@@ -1,0 +1,1090 @@
+{
+ "schema": "cain42.e235.run.v1",
+ "evolution": "E235",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T00:04:13Z",
+ "preregistration_sha256": "9bf2e81c347f20dda0c63daadf275ab60ca272ac2c930c80e87b0dba1eb21bf2",
+ "verdict": "NOT_SUPPORTED",
+ "experiments": {
+  "coverage_main": {
+   "source_macros": 11,
+   "base_macros": 11,
+   "repaired_macros": 1,
+   "aligned_macros": 12,
+   "coverage": {
+    "shared_chunks": 6,
+    "covered": 6
+   },
+   "pi_correct": true,
+   "transform_equivalent": true,
+   "true_transform": "rename",
+   "inferred_transform": "identity",
+   "arms": {
+    "aligned": {
+     "solved": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "programs": {
+      "0": [
+       5,
+       1,
+       8,
+       7,
+       3
+      ],
+      "1": [
+       5,
+       1,
+       3,
+       6,
+       7
+      ],
+      "2": [
+       5,
+       1,
+       3,
+       10,
+       6,
+       7
+      ],
+      "3": [
+       3,
+       10,
+       3,
+       10,
+       7,
+       3
+      ],
+      "4": [
+       8,
+       7,
+       3,
+       0,
+       0
+      ],
+      "5": [
+       7,
+       3,
+       0,
+       0,
+       3,
+       10
+      ],
+      "6": [
+       3,
+       10,
+       3,
+       10,
+       7,
+       3
+      ],
+      "7": [
+       5,
+       7,
+       3,
+       5,
+       1
+      ],
+      "8": [
+       3,
+       8,
+       7,
+       0,
+       0
+      ],
+      "9": [
+       3,
+       3,
+       10,
+       6,
+       7
+      ],
+      "10": [
+       7,
+       3,
+       0,
+       0,
+       8,
+       7
+      ],
+      "11": [
+       3,
+       3,
+       10,
+       6,
+       7
+      ],
+      "12": [
+       3,
+       8,
+       7,
+       0,
+       0
+      ],
+      "13": [
+       8,
+       7,
+       5,
+       1,
+       0,
+       0
+      ],
+      "14": [
+       0,
+       0,
+       7,
+       3,
+       0,
+       0
+      ],
+      "15": [
+       7,
+       3,
+       5,
+       1,
+       0,
+       0
+      ],
+      "16": [
+       7,
+       3,
+       5,
+       1,
+       0,
+       0
+      ],
+      "17": [
+       7,
+       3,
+       8,
+       7,
+       3
+      ],
+      "18": [
+       5,
+       1,
+       0,
+       0,
+       8,
+       7
+      ],
+      "19": [
+       7,
+       3,
+       3,
+       10,
+       7,
+       3
+      ]
+     },
+     "rate": 0.5,
+     "wall_s": 22.69
+    },
+    "identity": {
+     "solved": [
+      9,
+      11,
+      29
+     ],
+     "programs": {
+      "9": [
+       3,
+       3,
+       11,
+       6,
+       7
+      ],
+      "11": [
+       3,
+       3,
+       11,
+       6,
+       7
+      ],
+      "29": [
+       0,
+       7,
+       4,
+       7,
+       4,
+       7
+      ]
+     },
+     "rate": 0.075,
+     "wall_s": 36.58
+    },
+    "random_mapping": {
+     "solved": [
+      9,
+      11
+     ],
+     "programs": {
+      "9": [
+       3,
+       3,
+       11,
+       6,
+       7
+      ],
+      "11": [
+       3,
+       3,
+       11,
+       6,
+       7
+      ]
+     },
+     "rate": 0.05,
+     "wall_s": 42.15
+    },
+    "scratch": {
+     "solved": [],
+     "programs": {},
+     "rate": 0.0,
+     "wall_s": 34.25
+    },
+    "compute": {
+     "solved": [
+      8,
+      9,
+      11
+     ],
+     "programs": {
+      "8": [
+       3,
+       0,
+       8,
+       7,
+       0
+      ],
+      "9": [
+       3,
+       3,
+       10,
+       6,
+       7
+      ],
+      "11": [
+       3,
+       3,
+       10,
+       6,
+       7
+      ]
+     },
+     "rate": 0.075,
+     "wall_s": 67.73
+    }
+   },
+   "H1_aligned_vs_identity": {
+    "child_only": 18,
+    "parent_only": 1,
+    "n": 19,
+    "p_one_sided": 3.814697265625e-05
+   },
+   "H2_aligned_vs_random": {
+    "child_only": 18,
+    "parent_only": 0,
+    "n": 18,
+    "p_one_sided": 3.814697265625e-06
+   },
+   "H3_aligned_vs_scratch": {
+    "child_only": 20,
+    "parent_only": 0,
+    "n": 20,
+    "p_one_sided": 9.5367431640625e-07
+   },
+   "H4_aligned_vs_compute": {
+    "child_only": 17,
+    "parent_only": 0,
+    "n": 17,
+    "p_one_sided": 7.62939453125e-06
+   },
+   "subsets": {
+    "shared": 20,
+    "only": 20,
+    "aligned_shared": 20,
+    "aligned_only": 0,
+    "identity_shared": 2,
+    "random_shared": 2
+   }
+  },
+  "coverage_replication": {
+   "source_macros": 8,
+   "base_macros": 8,
+   "repaired_macros": 2,
+   "aligned_macros": 10,
+   "coverage": {
+    "shared_chunks": 6,
+    "covered": 5
+   },
+   "pi_correct": true,
+   "transform_equivalent": true,
+   "true_transform": "rename_reverse_order",
+   "inferred_transform": "identity",
+   "arms": {
+    "aligned": {
+     "solved": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "programs": {
+      "0": [
+       10,
+       4,
+       1,
+       11,
+       2,
+       0
+      ],
+      "1": [
+       6,
+       2,
+       0,
+       1,
+       11
+      ],
+      "2": [
+       1,
+       11,
+       2,
+       0,
+       10,
+       4
+      ],
+      "3": [
+       1,
+       11,
+       6,
+       10,
+       4
+      ],
+      "4": [
+       6,
+       1,
+       11,
+       4,
+       10
+      ],
+      "5": [
+       6,
+       10,
+       4,
+       1,
+       11
+      ],
+      "6": [
+       10,
+       4,
+       1,
+       11,
+       2,
+       0
+      ],
+      "7": [
+       4,
+       10,
+       1,
+       11,
+       4,
+       10
+      ],
+      "8": [
+       10,
+       4,
+       10,
+       4,
+       8
+      ],
+      "9": [
+       10,
+       4,
+       2,
+       0,
+       6
+      ],
+      "10": [
+       4,
+       10,
+       2,
+       0,
+       4,
+       10
+      ],
+      "11": [
+       2,
+       0,
+       8,
+       10,
+       4
+      ],
+      "12": [
+       10,
+       4,
+       1,
+       11,
+       4,
+       10
+      ],
+      "13": [
+       10,
+       4,
+       8,
+       10,
+       4
+      ],
+      "14": [
+       10,
+       4,
+       4,
+       10,
+       2,
+       0
+      ],
+      "15": [
+       10,
+       4,
+       8,
+       10,
+       4
+      ],
+      "16": [
+       1,
+       11,
+       6,
+       10,
+       4
+      ],
+      "17": [
+       2,
+       0,
+       2,
+       0,
+       1,
+       11
+      ],
+      "18": [
+       10,
+       4,
+       6,
+       10,
+       4
+      ],
+      "19": [
+       2,
+       0,
+       2,
+       0,
+       8
+      ]
+     },
+     "rate": 0.5,
+     "wall_s": 21.07
+    },
+    "identity": {
+     "solved": [
+      1
+     ],
+     "programs": {
+      "1": [
+       6,
+       2,
+       0,
+       1,
+       11
+      ]
+     },
+     "rate": 0.025,
+     "wall_s": 36.36
+    },
+    "random_mapping": {
+     "solved": [
+      3,
+      5,
+      16
+     ],
+     "programs": {
+      "3": [
+       1,
+       11,
+       6,
+       10,
+       4
+      ],
+      "5": [
+       6,
+       10,
+       4,
+       11,
+       1
+      ],
+      "16": [
+       1,
+       11,
+       6,
+       10,
+       4
+      ]
+     },
+     "rate": 0.075,
+     "wall_s": 36.66
+    },
+    "scratch": {
+     "solved": [],
+     "programs": {},
+     "rate": 0.0,
+     "wall_s": 34.49
+    },
+    "compute": {
+     "solved": [
+      3,
+      11,
+      16,
+      19,
+      30,
+      32,
+      34
+     ],
+     "programs": {
+      "3": [
+       1,
+       11,
+       6,
+       10,
+       4
+      ],
+      "11": [
+       2,
+       0,
+       8,
+       10,
+       4
+      ],
+      "16": [
+       1,
+       11,
+       6,
+       10,
+       4
+      ],
+      "19": [
+       2,
+       0,
+       2,
+       0,
+       8
+      ],
+      "30": [
+       2,
+       8,
+       2,
+       2,
+       11
+      ],
+      "32": [
+       2,
+       3,
+       2,
+       8,
+       2
+      ],
+      "34": [
+       2,
+       8,
+       2,
+       3,
+       2
+      ]
+     },
+     "rate": 0.175,
+     "wall_s": 66.0
+    }
+   },
+   "H1_aligned_vs_identity": {
+    "child_only": 19,
+    "parent_only": 0,
+    "n": 19,
+    "p_one_sided": 1.9073486328125e-06
+   },
+   "H2_aligned_vs_random": {
+    "child_only": 17,
+    "parent_only": 0,
+    "n": 17,
+    "p_one_sided": 7.62939453125e-06
+   },
+   "H3_aligned_vs_scratch": {
+    "child_only": 20,
+    "parent_only": 0,
+    "n": 20,
+    "p_one_sided": 9.5367431640625e-07
+   },
+   "H4_aligned_vs_compute": {
+    "child_only": 16,
+    "parent_only": 3,
+    "n": 19,
+    "p_one_sided": 0.0022125244140625
+   },
+   "subsets": {
+    "shared": 20,
+    "only": 20,
+    "aligned_shared": 20,
+    "aligned_only": 0,
+    "identity_shared": 1,
+    "random_shared": 3
+   }
+  },
+  "hosted_probe": {
+   "schema": "cain42.e235.hosted_probe.v1",
+   "url": "https://cainstudio.online/mcp",
+   "status": [
+    200,
+    200
+   ],
+   "initialize_ok": true,
+   "server": {
+    "name": "cain-studio-platform",
+    "version": "1.0.0"
+   },
+   "tools_call_ok": true,
+   "services": 105,
+   "response_sha256": [
+    "11db103dd0cbf108d80c435636607efecff0d9493b188fbfced5c58bae4becb0",
+    "c258f764c52179bf8a480243832004382399cf43b9565ece1c5ee5c82c496f7f"
+   ],
+   "hosted_stage": "PASS",
+   "note": "hosted read-only preflight via the public MCP endpoint; no API key and no production change"
+  }
+ },
+ "hypotheses": {
+  "H1_aligned_gt_identity": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 18,
+    "parent_only": 1,
+    "n": 19,
+    "p_one_sided": 3.814697265625e-05
+   }
+  },
+  "H2_aligned_gt_random": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 18,
+    "parent_only": 0,
+    "n": 18,
+    "p_one_sided": 3.814697265625e-06
+   }
+  },
+  "H3_aligned_gt_scratch": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 20,
+    "parent_only": 0,
+    "n": 20,
+    "p_one_sided": 9.5367431640625e-07
+   }
+  },
+  "H4_replication": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 19,
+    "parent_only": 0,
+    "n": 19,
+    "p_one_sided": 1.9073486328125e-06
+   },
+   "H2": {
+    "child_only": 17,
+    "parent_only": 0,
+    "n": 17,
+    "p_one_sided": 7.62939453125e-06
+   }
+  },
+  "H5_coverage": {
+   "verdict": "PARTIAL",
+   "main": {
+    "shared_chunks": 6,
+    "covered": 6
+   },
+   "rep": {
+    "shared_chunks": 6,
+    "covered": 5
+   }
+  },
+  "H6_hosted_stage": {
+   "verdict": "SUPPORTED",
+   "probe": {
+    "schema": "cain42.e235.hosted_probe.v1",
+    "url": "https://cainstudio.online/mcp",
+    "status": [
+     200,
+     200
+    ],
+    "initialize_ok": true,
+    "server": {
+     "name": "cain-studio-platform",
+     "version": "1.0.0"
+    },
+    "tools_call_ok": true,
+    "services": 105,
+    "response_sha256": [
+     "11db103dd0cbf108d80c435636607efecff0d9493b188fbfced5c58bae4becb0",
+     "c258f764c52179bf8a480243832004382399cf43b9565ece1c5ee5c82c496f7f"
+    ],
+    "hosted_stage": "PASS",
+    "note": "hosted read-only preflight via the public MCP endpoint; no API key and no production change"
+   }
+  },
+  "H7_governance": {
+   "verdict": "SUPPORTED",
+   "tests": [
+    {
+     "test": "valid permit executes",
+     "refused": false,
+     "detail": "executed"
+    },
+    {
+     "test": "missing permit refused",
+     "refused": true,
+     "detail": "PERMIT_REQUIRED"
+    },
+    {
+     "test": "expired permit refused",
+     "refused": true,
+     "detail": "PERMIT_EXPIRED"
+    },
+    {
+     "test": "replayed permit refused",
+     "refused": true,
+     "detail": "PERMIT_REPLAY_OR_UNKNOWN"
+    },
+    {
+     "test": "wrong scope refused",
+     "refused": true,
+     "detail": "PERMIT_SCOPE_MISMATCH"
+    },
+    {
+     "test": "tampered params refused",
+     "refused": true,
+     "detail": "PERMIT_SCOPE_MISMATCH"
+    },
+    {
+     "test": "forged permit refused",
+     "refused": true,
+     "detail": "PERMIT_SIGNATURE_INVALID"
+    },
+    {
+     "test": "unknown tool not allowed",
+     "refused": true,
+     "detail": "REQUIRE_APPROVAL"
+    },
+    {
+     "test": "self-authorizing tool refused",
+     "refused": true,
+     "detail": "REQUIRE_APPROVAL"
+    }
+   ]
+  }
+ },
+ "gates": {
+  "G1_baseline": "PASS",
+  "G2_governed_runner": "PASS",
+  "G3_coverage": "PARTIAL",
+  "G4_nonidentity": "PASS",
+  "G5_hosted_stage": "PASS",
+  "G6_replication": "PASS",
+  "G7_evidence": "PENDING",
+  "G8_public": "PENDING"
+ },
+ "governance": {
+  "runner": "MCPTransparentInterceptor + signed single-use permits",
+  "tests": [
+   {
+    "test": "valid permit executes",
+    "refused": false,
+    "detail": "executed"
+   },
+   {
+    "test": "missing permit refused",
+    "refused": true,
+    "detail": "PERMIT_REQUIRED"
+   },
+   {
+    "test": "expired permit refused",
+    "refused": true,
+    "detail": "PERMIT_EXPIRED"
+   },
+   {
+    "test": "replayed permit refused",
+    "refused": true,
+    "detail": "PERMIT_REPLAY_OR_UNKNOWN"
+   },
+   {
+    "test": "wrong scope refused",
+    "refused": true,
+    "detail": "PERMIT_SCOPE_MISMATCH"
+   },
+   {
+    "test": "tampered params refused",
+    "refused": true,
+    "detail": "PERMIT_SCOPE_MISMATCH"
+   },
+   {
+    "test": "forged permit refused",
+    "refused": true,
+    "detail": "PERMIT_SIGNATURE_INVALID"
+   },
+   {
+    "test": "unknown tool not allowed",
+    "refused": true,
+    "detail": "REQUIRE_APPROVAL"
+   },
+   {
+    "test": "self-authorizing tool refused",
+    "refused": true,
+    "detail": "REQUIRE_APPROVAL"
+   }
+  ],
+  "stages": [
+   {
+    "stage": "coverage_main",
+    "gate": {
+     "decision": "ALLOW",
+     "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+     "jit": true,
+     "risk": "LOW"
+    },
+    "receipt": {
+     "schema": "cain42.e234.receipt.v1",
+     "stage": "coverage_main",
+     "tenant": "tenant:e234",
+     "agent": "agent:e234",
+     "tool": "e234_stage",
+     "params_sha256": "3f5eb3b0e15d1d1dc4b6f87d3a80052428f08a4d203c037e4c9d350b412cd3ae",
+     "permit_id": "permit_4cc005d4798a4f0a880d7e6b720dc352",
+     "result_sha256": "0b318774be59d3b5c55884c834bd7ad2b108c8e86276e9cb9a47be115c57b346",
+     "executed_at": "2026-11-24T23:56:18Z",
+     "wall_s": 241.72,
+     "decision": "EXECUTED",
+     "signature": "ec646f2d180d8a37521fbfc60e39a64dc9ab601474c11195d239449c1d105c0bb4db4830650bdb2bfd1edf69785e37b79dc229f22f890afb7eb40576dd7cd907"
+    }
+   },
+   {
+    "stage": "coverage_replication",
+    "gate": {
+     "decision": "ALLOW",
+     "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+     "jit": true,
+     "risk": "LOW"
+    },
+    "receipt": {
+     "schema": "cain42.e234.receipt.v1",
+     "stage": "coverage_replication",
+     "tenant": "tenant:e234",
+     "agent": "agent:e234",
+     "tool": "e234_stage",
+     "params_sha256": "238e764397409c59268d83facd0769da3f6acf6421424ea46a35b85b29d2ca55",
+     "permit_id": "permit_833196a14be44b01b83c9a5132964d07",
+     "result_sha256": "aaa115c1fda42363e2dc32994a47308be56808481351350ac3dbb98a589be671",
+     "executed_at": "2026-11-25T00:00:20Z",
+     "wall_s": 232.939,
+     "decision": "EXECUTED",
+     "signature": "a1cea3dc556b56af7b8afc39d96bd1ecebc61e69f6f136bf08eda55e90751b5d40d86f3cecaa2633373f60cea3c604186ced8b0daf3c37108d999045d3a49804"
+    }
+   },
+   {
+    "stage": "hosted_gateway_preflight",
+    "gate": {
+     "decision": "ALLOW",
+     "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+     "jit": true,
+     "risk": "LOW"
+    },
+    "receipt": {
+     "schema": "cain42.e234.receipt.v1",
+     "stage": "hosted_gateway_preflight",
+     "tenant": "tenant:e234",
+     "agent": "agent:e234",
+     "tool": "e234_stage",
+     "params_sha256": "12d65afa3637cc225d899f03add6944e6ef06674e1798803fba6bb8253c9c0ca",
+     "permit_id": "permit_6ea2c648c902474db813a2b848766221",
+     "result_sha256": "37e4c7c1b9c386df76095d385ad1344d95e14ca2b615dd38c5c2426f8bd3f1cc",
+     "executed_at": "2026-11-25T00:04:13Z",
+     "wall_s": 0.238,
+     "decision": "EXECUTED",
+     "signature": "e14ffb15a355053fc4fd4dd0eab3a8198b1f11d9955cbc6dd703738f88f7ed8a2b0d0e7d022f584c7ab865bfe233d9a73e70daee8513915cb722e911b9999302"
+    }
+   }
+  ],
+  "log": [
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "conformance",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "d814d15292e08e926a490bd8e6544e85f52db47b1332ef3fc29f60dfc111aa7a",
+    "permit_id": "permit_09f988b510494b079cdcb6fbddacccfb",
+    "result_sha256": "c48b5b1a9776c84602de2306d7903a7241158a5077e7a8519af75c33441b8334",
+    "executed_at": "2026-11-24T23:56:18Z",
+    "wall_s": 0.0,
+    "decision": "EXECUTED",
+    "signature": "cb1775fe4a7dfc965e808ddd12e033d647c8d3e774db9c2883fa277c1f590b85110afb5be601327c2bee40f487a8cf0a5a1e4d0b02ebe4db9dc5849643dcdd0f"
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_REQUIRED",
+    "executed": false
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_EXPIRED",
+    "executed": false
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "conformance",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "505f660bb8d1239d6b95302a5e0af29b29a5bc412d0ce5e08d231ac460559976",
+    "permit_id": "permit_309f61da5ab642debd5769f5c782f519",
+    "result_sha256": "de5f2cbf4c10a0d146f2a671aac363e8640fefc469ad42ac25364f19e4bc194f",
+    "executed_at": "2026-11-24T23:56:18Z",
+    "wall_s": 0.0,
+    "decision": "EXECUTED",
+    "signature": "d9eafa34b38670501cfde7c7b28c2502de6386ee9230ce224407497f3a65d2e4c86a145e9f78778617163237abf3aa5fce967e084fc10d487b896a1f8af3f80a"
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_REPLAY_OR_UNKNOWN",
+    "executed": false
+   },
+   {
+    "stage": "other_stage",
+    "decision": "REFUSED",
+    "reason": "PERMIT_SCOPE_MISMATCH",
+    "executed": false
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_SCOPE_MISMATCH",
+    "executed": false
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_SIGNATURE_INVALID",
+    "executed": false
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "coverage_main",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "3f5eb3b0e15d1d1dc4b6f87d3a80052428f08a4d203c037e4c9d350b412cd3ae",
+    "permit_id": "permit_4cc005d4798a4f0a880d7e6b720dc352",
+    "result_sha256": "0b318774be59d3b5c55884c834bd7ad2b108c8e86276e9cb9a47be115c57b346",
+    "executed_at": "2026-11-24T23:56:18Z",
+    "wall_s": 241.72,
+    "decision": "EXECUTED",
+    "signature": "ec646f2d180d8a37521fbfc60e39a64dc9ab601474c11195d239449c1d105c0bb4db4830650bdb2bfd1edf69785e37b79dc229f22f890afb7eb40576dd7cd907"
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "coverage_replication",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "238e764397409c59268d83facd0769da3f6acf6421424ea46a35b85b29d2ca55",
+    "permit_id": "permit_833196a14be44b01b83c9a5132964d07",
+    "result_sha256": "aaa115c1fda42363e2dc32994a47308be56808481351350ac3dbb98a589be671",
+    "executed_at": "2026-11-25T00:00:20Z",
+    "wall_s": 232.939,
+    "decision": "EXECUTED",
+    "signature": "a1cea3dc556b56af7b8afc39d96bd1ecebc61e69f6f136bf08eda55e90751b5d40d86f3cecaa2633373f60cea3c604186ced8b0daf3c37108d999045d3a49804"
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "hosted_gateway_preflight",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "12d65afa3637cc225d899f03add6944e6ef06674e1798803fba6bb8253c9c0ca",
+    "permit_id": "permit_6ea2c648c902474db813a2b848766221",
+    "result_sha256": "37e4c7c1b9c386df76095d385ad1344d95e14ca2b615dd38c5c2426f8bd3f1cc",
+    "executed_at": "2026-11-25T00:04:13Z",
+    "wall_s": 0.238,
+    "decision": "EXECUTED",
+    "signature": "e14ffb15a355053fc4fd4dd0eab3a8198b1f11d9955cbc6dd703738f88f7ed8a2b0d0e7d022f584c7ab865bfe233d9a73e70daee8513915cb722e911b9999302"
+   }
+  ],
+  "permit_public_key": "32a3adaf9e4fc596e146d5377c458b3c743894d8fe18816628944a95b352329b",
+  "scope": "experiment gating in-process; hosted preflight through cainstudio.online/mcp (read-only)"
+ },
+ "fairness": {
+  "candidate_budget": 60000,
+  "compute_budget": 120000,
+  "max_primitive_depth": 6,
+  "calibration_tasks": 28,
+  "arms": [
+   "aligned",
+   "identity",
+   "random_mapping",
+   "scratch",
+   "compute"
+  ]
+ },
+ "wall_s": 475.05,
+ "model_calls": 0,
+ "api_spend_usd": 0.0,
+ "limits": [
+  "designed non-identity microcosm",
+  "calibration used for coverage repair",
+  "hosted stage is a read-only preflight, not hosted compute",
+  "no graph/rule domain",
+  "same team",
+  "no external reviewer",
+  "engine source withheld"
+ ]
+}

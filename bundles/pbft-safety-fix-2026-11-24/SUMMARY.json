@@ -1,0 +1,68 @@
+{
+ "stress": {
+  "heavy-a-approved": {
+   "runs": 12,
+   "runs_with_safety_violation": 0,
+   "recovered": 12,
+   "accepted": 44,
+   "requests": 133
+  },
+  "heavy-a-base": {
+   "runs": 14,
+   "runs_with_safety_violation": 1,
+   "recovered": 14,
+   "accepted": 100,
+   "requests": 154
+  },
+  "heavy-a-hotfix": {
+   "runs": 12,
+   "runs_with_safety_violation": 0,
+   "recovered": 12,
+   "accepted": 42,
+   "requests": 133
+  },
+  "heavy-b-base": {
+   "runs": 60,
+   "runs_with_safety_violation": 0,
+   "recovered": 60,
+   "accepted": 444,
+   "requests": 662
+  },
+  "heavy-b-hotfix": {
+   "runs": 60,
+   "runs_with_safety_violation": 0,
+   "recovered": 60,
+   "accepted": 256,
+   "requests": 670
+  },
+  "moderate-base": {
+   "runs": 40,
+   "runs_with_safety_violation": 0,
+   "recovered": 40,
+   "accepted": 430,
+   "requests": 440
+  },
+  "moderate-hotfix": {
+   "runs": 40,
+   "runs_with_safety_violation": 0,
+   "recovered": 40,
+   "accepted": 408,
+   "requests": 441
+  }
+ },
+ "live": {
+  "cluster": "cain-mr-03",
+  "commit": "6f34605454ab6bfa6c99f4d427c18339df50070c",
+  "image_id": "sha256:2404ed8fc61f91dd795b83ae8a16f52cd2af8d002f213042c643e581700aaf8c",
+  "upgraded_at": "2026-11-24T18:52:23Z",
+  "nodes_upgraded": 4,
+  "post_upgrade_proof": "proof-000386 OPERATIONAL, certificate verified, 4/4 reachable, agreement true, health DEGRADED_UNTRUSTED_REPLICA (node-1 is the preserved witness)",
+  "monitor_560s": {
+   "samples": 27,
+   "samples_with_a_replica_refusing_votes": 18,
+   "samples_with_two_refusing": 1,
+   "zero_progress_samples": 0,
+   "commits": 555
+  }
+ }
+}

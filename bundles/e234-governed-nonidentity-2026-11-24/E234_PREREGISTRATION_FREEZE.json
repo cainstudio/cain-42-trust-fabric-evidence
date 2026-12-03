@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.e234.freeze.v1",
+ "frozen_at": "2026-11-24T21:23:03Z",
+ "preregistration_sha256": "ab6ff1e8f752096c47f8c1e273d9e854e14f3fe8c3afec4a441471b6832db5ef",
+ "engine_sha256": {
+  "e234/engine.py": "666540536b605259c03d6f16ffe00858e3e1fcdef865f00a8061aa04359a1b54",
+  "e234/run.py": "66fd137facdee1698d7cf594e5bd7beeb0c769960efc6d7158d40525816e6ad7",
+  "e234/runner.py": "98ac9e086402e28a0c8f33dfc4d733a5788f11e16739134db0c6a269961a958b"
+ },
+ "salt_master_commitment_sha256": "914cf9aef361ac46024b88d562e6967a30f2bc286c73c5ab509aa01a8d42d4ec"
+}

@@ -1,0 +1,256 @@
+{
+ "schema": "cain42.e188.claim_guard.v1",
+ "generated_at": "2026-11-24T16:50:27Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "surfaces_checked": 22,
+ "checks": [
+  {
+   "surface": "clawx-site/rsi-capability.html",
+   "exists": true,
+   "must": [
+    "6 \u2192 14 \u2192 28",
+    "62 / 144",
+    "G3 and G4 do not",
+    "record-level",
+    "OMEGA-000000137"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/rsi-capability.html",
+   "exists": true,
+   "must": [
+    "6 \u2192 14 \u2192 28",
+    "62 / 144",
+    "G3 and G4 do not",
+    "record-level",
+    "OMEGA-000000137"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/index.html",
+   "exists": true,
+   "must": [
+    "E185 AUDIT OF E184",
+    "6 \u2192 14 \u2192 28",
+    "62 tasks"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/index.html",
+   "exists": true,
+   "must": [
+    "E185 AUDIT OF E184",
+    "6 \u2192 14 \u2192 28",
+    "62 tasks"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/mcpgate_home.html",
+   "exists": true,
+   "must": [
+    "E185 AUDIT OF E184",
+    "6 \u2192 14 \u2192 28",
+    "62 tasks"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/compounding.html",
+   "exists": true,
+   "must": [
+    "E185 AUDIT OF E184",
+    "6 \u2192 14 \u2192 28",
+    "62/144"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/compounding.html",
+   "exists": true,
+   "must": [
+    "E185 AUDIT OF E184",
+    "6 \u2192 14 \u2192 28",
+    "62/144"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/agi-evidence-index.html",
+   "exists": true,
+   "must": [
+    "E185 audit of E184",
+    "6 \u2192 14 \u2192 28",
+    "62/144"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/agi-evidence-index.html",
+   "exists": true,
+   "must": [
+    "E185 audit of E184",
+    "6 \u2192 14 \u2192 28",
+    "62/144"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/llms.txt",
+   "exists": true,
+   "must": [
+    "E185",
+    "6 -> 14 -> 28",
+    "62/144"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/llms.txt",
+   "exists": true,
+   "must": [
+    "E185",
+    "6 -> 14 -> 28",
+    "62/144"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/verify-rsi.html",
+   "exists": true,
+   "must": [
+    "6 \u2192 14 \u2192 28",
+    "62",
+    "Ed25519"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/verify-rsi.html",
+   "exists": true,
+   "must": [
+    "6 \u2192 14 \u2192 28",
+    "62",
+    "Ed25519"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "integrations/huggingface-space/verify-rsi.html",
+   "exists": true,
+   "must": [
+    "6 \u2192 14 \u2192 28",
+    "62",
+    "Ed25519"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/verify-rsi.js",
+   "exists": true,
+   "must": [
+    "Ed25519",
+    "mcnemar",
+    "sha256Hex"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/verify-rsi.js",
+   "exists": true,
+   "must": [
+    "Ed25519",
+    "mcnemar",
+    "sha256Hex"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "integrations/huggingface-space/verify-rsi.js",
+   "exists": true,
+   "must": [
+    "Ed25519",
+    "mcnemar",
+    "sha256Hex"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/rsi-claims.json",
+   "exists": true,
+   "must": [
+    "C185-STRICT",
+    "AUDITED_NARROWED",
+    "6 \u2192 14 \u2192 28"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/rsi-claims.json",
+   "exists": true,
+   "must": [
+    "C185-STRICT",
+    "AUDITED_NARROWED",
+    "6 \u2192 14 \u2192 28"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "integrations/huggingface-space/rsi-claims.json",
+   "exists": true,
+   "must": [
+    "C185-STRICT",
+    "AUDITED_NARROWED",
+    "6 \u2192 14 \u2192 28"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "clawx-site/organism-history.json",
+   "exists": true,
+   "must": [
+    "6 -> 14 -> 28",
+    "62 of the published 144"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "surface": "platform-gateway/frontend/organism-history.json",
+   "exists": true,
+   "must": [
+    "6 -> 14 -> 28",
+    "62 of the published 144"
+   ],
+   "missing": [],
+   "ok": true
+  }
+ ],
+ "forbidden_checked": 7,
+ "forbidden_hits": [],
+ "all_passed": true,
+ "meaning": "Every checked public surface carries the E185 strict count and caveats; none carries a withdrawn overclaim."
+}

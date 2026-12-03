@@ -1,0 +1,28 @@
+{
+ "name": "OMEGA SEAL",
+ "schema": "cain42.omega_seal.v1",
+ "domain": "cain42.omega-seal.v1",
+ "signed_message": "cain42.omega-seal.v1\\x1f sha256hex(canonical JSON of the seal without signature_b64)",
+ "canonical_json": "sort_keys, separators (',', ':'), ensure_ascii",
+ "rule": "Every recorded decision carries an OMEGA SEAL. authorizes=true only for an unqualified YES (verdict ALLOWED, not blocked, enforcing, no NO-type stage, signed record); only such a seal can be redeemed, once, before expires_at. A NO seal is a signed receipt of the NO.",
+ "ttl_seconds": 30,
+ "keys": {
+  "8fcdf85b4a675f0e": "FkHArqH0TyLOOqTFtDaJqUUWj8XhXF4EGmxkaaqoWFA="
+ },
+ "verify": "POST /fabric/omega-seal/verify {\"seal\": {...}}  (does not spend)",
+ "redeem": "POST /fabric/omega-seal/redeem {\"seal\": {...}, \"resource\": \"...\"}  (spends once)",
+ "offline_verifier": "https://cainstudio.online/proof/bundle/omega-seal/verify_omega_seal.py",
+ "results": [
+  "ACCEPTED",
+  "VALID",
+  "REPLAYED",
+  "EXPIRED",
+  "NOT_YET_VALID",
+  "INVALID_SIGNATURE",
+  "UNKNOWN_KEY",
+  "MALFORMED",
+  "NOT_ALLOWED",
+  "LEDGER_ERROR"
+ ],
+ "honest_scope": "Signed by the gateway's self-generated decision key (integrity, not third-party identity). It governs only resources that redeem it. AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL."
+}

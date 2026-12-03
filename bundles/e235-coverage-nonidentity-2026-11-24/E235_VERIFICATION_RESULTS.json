@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e235.verification.v1",
+ "generated_at": "2026-11-25T00:08:55Z",
+ "returncode": 0,
+ "output": "{\"checks\": 38, \"passed\": 38, \"ok\": true, \"verification\": \"E235 coverage-matched retest + hosted MCPGate stage\"}",
+ "passed": true
+}

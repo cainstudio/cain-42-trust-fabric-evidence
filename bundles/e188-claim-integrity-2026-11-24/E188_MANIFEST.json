@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.e188.manifest.v1",
+ "evolution": "E188",
+ "label": "ENGINEERING_VERIFICATION",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-24T16:56:36Z",
+ "files": {
+  "E188_BROWSER_VERIFIER_RESULTS.json": "77b92b976f70233c25d1789f9dd729bc43bc58c0db2d92d9adc3d07c9add10a5",
+  "E188_CLAIM_GUARD.json": "6e21bc9e8c98f6e2baaa7b8c9c35738803da7f671801e669091b6432a1d9ee90",
+  "E188_FINAL_REPORT.md": "958b9e74c3f2189a622a07fbbd24aab866e98f6e9fc1902125dd0424fc66d1c7",
+  "RSI_CLAIMS.json": "b9b29838908804e815070b34bf133ab0271fb75f79877660e63b6b81843cb052",
+  "verify_e188_offline.py": "9a2ab82f1abaddec07e5a504b255401acb52f189cc003f20606d6b5a03c08338"
+ },
+ "merkle_root": "c110b9a7378368daa5c35adaefcd8c78d5d55a8a00b482153a94d97c8912a4e6",
+ "pubkey_ed25519": "de6def91e19901af810a6b3dd936650a211e282d86ebed380754342fc374663d",
+ "pubkey_fingerprint": "de6def91e19901af",
+ "key_note": "self-generated for E188 (integrity, not third-party identity)",
+ "headline": {
+  "guard": {
+   "surfaces": 22,
+   "forbidden_hits": 0,
+   "all_passed": true
+  },
+  "browser": {
+   "all_ok": true,
+   "signature_ok": true,
+   "file_hashes_ok": true,
+   "per_step_ok": true,
+   "pooled_ok": true,
+   "holm_ok": true,
+   "strict_ok": true,
+   "claims_ok": true,
+   "strict_curve": [
+    6,
+    14,
+    28,
+    33,
+    34
+   ]
+  }
+ },
+ "signature": "2c3d9c6393b5802951d2b16113427ad303cfd3acea04bbedefbe4e72e264cd28798ac1a6bc572c6b2e6a6d28d17464733b8e3488c8906d8cc97c302528666405"
+}

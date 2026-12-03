@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.e235.preregistration.v1",
+ "evolution": "E235",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-24T21:42:21Z",
+ "head_at_freeze": "b24947518a7132bb969e76f127526c40d3501a55",
+ "questions": [
+  "Does explicit coverage repair remove the E234 source-coverage confound and make non-identity transfer reliable on fresh salts?",
+  "Can a stage be routed through the hosted cainstudio.online/mcp gateway, not only the in-process interceptor?"
+ ],
+ "design": {
+  "source": "Z6 single 2-op chunks; 48 dev, 12 validation, 20 sealed",
+  "target": "Z101 vectors length 6; 20 shared + 20 target-only; 5 examples + 7 held-out; primitive 60k depth-8 scratch filter",
+  "transform": "target-salt op permutation + one non-identity transform (rename, reverse chunk, reverse order, both)",
+  "calibration": "12 single-op + 8 chunk + 8 pair tasks; used for mapping AND coverage repair, never sealed selection",
+  "coverage_repair": "for each calibration chunk not covered by mapped source macros, add one strict-passing 2-op target macro; require 6/6 shared chunks covered",
+  "arms": [
+   "aligned",
+   "identity",
+   "random_mapping",
+   "scratch",
+   "compute 2x"
+  ],
+  "budgets": {
+   "candidate_budget": 60000,
+   "compute_budget": 120000,
+   "max_primitive_depth": 6,
+   "max_entries": 8
+  },
+  "hosted_stage": "initialize + tools/call list_services on https://cainstudio.online/mcp (read-only, no key)"
+ },
+ "hypotheses": {
+  "H1": "aligned > identity",
+  "H2": "aligned > random mapping",
+  "H3": "aligned > scratch",
+  "H4": "replication",
+  "H5": "coverage 6/6 on both salts",
+  "H6": "hosted stage PASS",
+  "H7": "governance 9/9"
+ },
+ "verdict_rule": "COVERAGE_MATCHED_NONIDENTITY_SUPPORTED iff H1,H2,H3,H4,H5",
+ "engine_sha256": {
+  "e235/engine.py": "92ca6b37ca6d3c2ea28750afb7835766fa45976a4949ba1d1c5b72b28ee3ff36",
+  "e235/run.py": "d27f48a6f18cf41ffc9bcc75a67106f96c5c1aac85eadeb1c3ec6e955e35296e",
+  "e235/hosted.py": "5d19ddde88bfa3ed41a54a45914d790047a92893d2f1ce5779cf85d0ef0fc0e6",
+  "e234/runner.py": "98ac9e086402e28a0c8f33dfc4d733a5788f11e16739134db0c6a269961a958b"
+ },
+ "salt_commitments_sha256": {
+  "s_main": "0c2d263610ba3127e8cebfcae56b05e40bf84b19df3c544372c1ef4cc0e0de94",
+  "t_main": "0d3448550771fc5a9414bd0f192c81800da47ab5a7624f473e4d10c0812548e4",
+  "s_rep": "56130b342a5adcc59897e816faa99ba44312cf47d0a8e47f854f250cef549d06",
+  "t_rep": "6f1bba3139045e423b30d4477910e8ae65289dcaafc7bb003052bec9ea95f8bc"
+ },
+ "salt_master_commitment_sha256": "2fdbef848745fe14e635b5ac61e01ac648edc4ba53ef4edcb078dda09e98b60e",
+ "limits": [
+  "designed non-identity microcosm",
+  "calibration used for coverage repair",
+  "hosted stage is a read-only preflight, not hosted compute",
+  "no graph/rule domain",
+  "same team",
+  "no external reviewer",
+  "engine source withheld"
+ ]
+}

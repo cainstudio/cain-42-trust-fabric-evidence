@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.pbft-safety-fix.v1",
+ "generated_at": "2026-11-24T19:05:04Z",
+ "files": {
+  "REPORT.md": "47ca24a2ba038135df09c33831ac1a97289e28ef6dac6d939a5eb79964920a8d",
+  "SUMMARY.json": "634ff91958eed89389df818748152645a7a764bca94e65bdec0c31015a80dac1",
+  "stress/heavy-a-approved.jsonl": "6796a44792ff497d61a0bf7883823612f5c4a1d668056a4bfce4684f6fdfe56f",
+  "stress/heavy-a-base.jsonl": "dd2742cd352a7f901fa622ebc53a06603bb4ce117e42e0f99049c8aea23bbd34",
+  "stress/heavy-a-hotfix.jsonl": "7edb87dbf9fa350298804ccea514f0fd9ef85f5bce3d94e34540259dab773676",
+  "stress/heavy-b-base.jsonl": "57a87ddc4316e204e688cf05b53a3fd7ec6c5fe34166b6b5a1089d9529f1d1a7",
+  "stress/heavy-b-hotfix.jsonl": "19a2648005ea9f089cb0506b1d84c8e69d4e10b0fd49642de567620366954b0c",
+  "stress/moderate-base.jsonl": "34d28f0b54f00c32468b8652f051bbb568921a89dd9d3df58926c0d516409fa6",
+  "stress/moderate-hotfix.jsonl": "baa776754f303de9d2d50af6238c58eed088c5b2dd2d1a3dc3e8a893797b1dfc",
+  "verify_pbft_fix_offline.py": "641872a297f424bc0a186cad6bdbb02048286b5b997b66207a28f8987b157e96"
+ },
+ "merkle_root": "bc9e138157b41bcc6430b841a11f3e898df47d6466121f036ecd5c058fdc7d21",
+ "pubkey_ed25519": "187b67f805db0e48898bab53fc8be6ec712785a4a7899016ddb8344ce670f2cd",
+ "key_note": "self-generated (integrity, not identity)",
+ "signature": "99b2a997dbd2b0c6379161ef4fe8f6334bcf0258108d649c6858e1528544fdd48d4a27c8a24e652e604aa33aa4d72b9a3887dd6e0abed8597f18ae44247f0c0f"
+}

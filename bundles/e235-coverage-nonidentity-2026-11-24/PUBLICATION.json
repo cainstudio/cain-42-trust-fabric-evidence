@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.e235.publication.v1",
+ "evolution": "E235",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-25T00:10:53Z",
+ "merkle_root": "32153acb7b9430acca698f63f69610c88ec3afb86c60c94a7254b4d82799092f",
+ "seal": "OMEGA-000000169",
+ "seal_verdict": "ALLOWED",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e235.html",
+  "mcpgate": "https://mcpgate.online/e235.html",
+  "clawx": "https://clawx.click/e235.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e235_offline.py",
+ "verifier_checks": "38/38",
+ "tamper": "15/15 rejected",
+ "limits": [
+  "designed non-identity microcosm",
+  "preregistered verdict NOT_SUPPORTED (coverage 5/6 on replication)",
+  "gains on shared concepts only (target-only 0/20)",
+  "run.py edited after freeze (disclosed D1)",
+  "hosted stage is a read-only preflight",
+  "no external reviewer",
+  "engine source withheld"
+ ]
+}

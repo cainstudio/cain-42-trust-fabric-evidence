@@ -1,0 +1,1095 @@
+{
+ "schema": "cain42.e234.run.v1",
+ "evolution": "E234",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-24T21:30:57Z",
+ "preregistration_sha256": "ab6ff1e8f752096c47f8c1e273d9e854e14f3fe8c3afec4a441471b6832db5ef",
+ "verdict": "NOT_SUPPORTED",
+ "experiments": {
+  "nonidentity_main": {
+   "source_macros": 8,
+   "true_pi": [
+    3,
+    2,
+    10,
+    11,
+    9,
+    8,
+    7,
+    1,
+    0,
+    4,
+    5,
+    6
+   ],
+   "inferred_pi": [
+    3,
+    2,
+    10,
+    11,
+    9,
+    8,
+    7,
+    1,
+    0,
+    4,
+    5,
+    6
+   ],
+   "pi_meta": {
+    "method": "single-op calibration probes; first matching target primitive"
+   },
+   "pi_correct": true,
+   "true_transform": "rename_reverse_order",
+   "inferred_transform": "identity",
+   "transform_scores": {
+    "identity": 5,
+    "rename": 5,
+    "rename_reverse_chunk": 4,
+    "rename_reverse_order": 5,
+    "rename_reverse_chunk_and_order": 4
+   },
+   "transform_correct": true,
+   "transform_equivalent": true,
+   "arms": {
+    "aligned": {
+     "solved": [
+      10,
+      18,
+      22,
+      23
+     ],
+     "programs": {
+      "10": [
+       2,
+       8,
+       7,
+       0,
+       0
+      ],
+      "18": [
+       2,
+       0,
+       0,
+       8,
+       7
+      ],
+      "22": [
+       3,
+       2,
+       3,
+       7,
+       6
+      ],
+      "23": [
+       5,
+       6,
+       3,
+       10,
+       0
+      ]
+     },
+     "rate": 0.1,
+     "wall_s": 35.62
+    },
+    "identity": {
+     "solved": [
+      18,
+      23,
+      31,
+      33,
+      37
+     ],
+     "programs": {
+      "18": [
+       2,
+       0,
+       8,
+       0,
+       7
+      ],
+      "23": [
+       5,
+       6,
+       3,
+       0,
+       10
+      ],
+      "31": [
+       5,
+       0,
+       10,
+       11,
+       6
+      ],
+      "33": [
+       5,
+       7,
+       2,
+       0,
+       10
+      ],
+      "37": [
+       5,
+       0,
+       10,
+       0,
+       10
+      ]
+     },
+     "rate": 0.125,
+     "wall_s": 34.86
+    },
+    "random_mapping": {
+     "solved": [
+      21,
+      22,
+      24,
+      25,
+      27,
+      33,
+      38
+     ],
+     "programs": {
+      "21": [
+       6,
+       3,
+       7,
+       2,
+       5
+      ],
+      "22": [
+       3,
+       6,
+       7,
+       2,
+       3
+      ],
+      "24": [
+       6,
+       3,
+       7,
+       2,
+       5
+      ],
+      "25": [
+       7,
+       2,
+       7,
+       2,
+       7,
+       2
+      ],
+      "27": [
+       5,
+       7,
+       2,
+       6,
+       3
+      ],
+      "33": [
+       5,
+       7,
+       2,
+       0,
+       10
+      ],
+      "38": [
+       0,
+       10,
+       7,
+       2,
+       7,
+       2
+      ]
+     },
+     "rate": 0.175,
+     "wall_s": 32.31
+    },
+    "scratch": {
+     "solved": [],
+     "programs": {},
+     "rate": 0.0,
+     "wall_s": 30.48
+    },
+    "compute": {
+     "solved": [
+      10,
+      18,
+      22
+     ],
+     "programs": {
+      "10": [
+       2,
+       8,
+       7,
+       0,
+       0
+      ],
+      "18": [
+       2,
+       0,
+       0,
+       8,
+       7
+      ],
+      "22": [
+       3,
+       2,
+       3,
+       6,
+       7
+      ]
+     },
+     "rate": 0.075,
+     "wall_s": 58.11
+    }
+   },
+   "H1_aligned_vs_identity": {
+    "child_only": 2,
+    "parent_only": 3,
+    "n": 5,
+    "p_one_sided": 0.8125
+   },
+   "H2_aligned_vs_random_mapping": {
+    "child_only": 3,
+    "parent_only": 6,
+    "n": 9,
+    "p_one_sided": 0.91015625
+   },
+   "H3_aligned_vs_scratch": {
+    "child_only": 4,
+    "parent_only": 0,
+    "n": 4,
+    "p_one_sided": 0.0625
+   },
+   "H4_aligned_vs_compute": {
+    "child_only": 1,
+    "parent_only": 0,
+    "n": 1,
+    "p_one_sided": 0.5
+   },
+   "subsets": {
+    "shared": 20,
+    "only": 20,
+    "aligned_shared": 2,
+    "aligned_only": 2,
+    "identity_shared": 1,
+    "random_shared": 0
+   }
+  },
+  "nonidentity_replication": {
+   "source_macros": 10,
+   "true_pi": [
+    6,
+    0,
+    4,
+    11,
+    8,
+    9,
+    3,
+    10,
+    5,
+    7,
+    1,
+    2
+   ],
+   "inferred_pi": [
+    6,
+    0,
+    4,
+    11,
+    8,
+    9,
+    3,
+    10,
+    5,
+    7,
+    1,
+    2
+   ],
+   "pi_meta": {
+    "method": "single-op calibration probes; first matching target primitive"
+   },
+   "pi_correct": true,
+   "true_transform": "rename_reverse_order",
+   "inferred_transform": "identity",
+   "transform_scores": {
+    "identity": 10,
+    "rename": 10,
+    "rename_reverse_chunk": 5,
+    "rename_reverse_order": 10,
+    "rename_reverse_chunk_and_order": 5
+   },
+   "transform_correct": true,
+   "transform_equivalent": true,
+   "arms": {
+    "aligned": {
+     "solved": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "programs": {
+      "2": [
+       2,
+       1,
+       2,
+       7,
+       2,
+       1
+      ],
+      "3": [
+       6,
+       2,
+       7,
+       0,
+       1
+      ],
+      "4": [
+       0,
+       1,
+       2,
+       1,
+       2,
+       7
+      ],
+      "7": [
+       2,
+       7,
+       2,
+       1,
+       8
+      ],
+      "8": [
+       0,
+       1,
+       2,
+       7,
+       0,
+       1
+      ],
+      "15": [
+       2,
+       1,
+       2,
+       1,
+       0,
+       1
+      ],
+      "16": [
+       2,
+       1,
+       0,
+       1,
+       8
+      ],
+      "17": [
+       4,
+       11,
+       2,
+       1,
+       2,
+       7
+      ],
+      "18": [
+       2,
+       7,
+       8,
+       2,
+       1
+      ],
+      "19": [
+       0,
+       1,
+       2,
+       7,
+       0,
+       1
+      ]
+     },
+     "rate": 0.25,
+     "wall_s": 28.94
+    },
+    "identity": {
+     "solved": [
+      10,
+      14,
+      18
+     ],
+     "programs": {
+      "10": [
+       1,
+       1,
+       6,
+       0,
+       0
+      ],
+      "14": [
+       4,
+       1,
+       0,
+       11,
+       6
+      ],
+      "18": [
+       2,
+       7,
+       8,
+       2,
+       1
+      ]
+     },
+     "rate": 0.075,
+     "wall_s": 37.11
+    },
+    "random_mapping": {
+     "solved": [
+      16,
+      25,
+      31,
+      34,
+      39
+     ],
+     "programs": {
+      "16": [
+       2,
+       1,
+       1,
+       0,
+       8
+      ],
+      "25": [
+       0,
+       11,
+       1,
+       3,
+       1,
+       3
+      ],
+      "31": [
+       1,
+       11,
+       1,
+       3,
+       1,
+       3
+      ],
+      "34": [
+       0,
+       11,
+       1,
+       3,
+       1,
+       3
+      ],
+      "39": [
+       0,
+       11,
+       1,
+       3,
+       1,
+       3
+      ]
+     },
+     "rate": 0.125,
+     "wall_s": 35.27
+    },
+    "scratch": {
+     "solved": [],
+     "programs": {},
+     "rate": 0.0,
+     "wall_s": 33.86
+    },
+    "compute": {
+     "solved": [
+      5,
+      7,
+      13,
+      14,
+      16,
+      18
+     ],
+     "programs": {
+      "5": [
+       2,
+       1,
+       2,
+       6,
+       7
+      ],
+      "7": [
+       2,
+       7,
+       2,
+       1,
+       8
+      ],
+      "13": [
+       2,
+       0,
+       1,
+       1,
+       8
+      ],
+      "14": [
+       4,
+       0,
+       1,
+       11,
+       6
+      ],
+      "16": [
+       2,
+       0,
+       1,
+       1,
+       8
+      ],
+      "18": [
+       2,
+       7,
+       2,
+       1,
+       9
+      ]
+     },
+     "rate": 0.15,
+     "wall_s": 63.43
+    }
+   },
+   "H1_aligned_vs_identity": {
+    "child_only": 9,
+    "parent_only": 2,
+    "n": 11,
+    "p_one_sided": 0.03271484375
+   },
+   "H2_aligned_vs_random_mapping": {
+    "child_only": 9,
+    "parent_only": 4,
+    "n": 13,
+    "p_one_sided": 0.1334228515625
+   },
+   "H3_aligned_vs_scratch": {
+    "child_only": 10,
+    "parent_only": 0,
+    "n": 10,
+    "p_one_sided": 0.0009765625
+   },
+   "H4_aligned_vs_compute": {
+    "child_only": 7,
+    "parent_only": 3,
+    "n": 10,
+    "p_one_sided": 0.171875
+   },
+   "subsets": {
+    "shared": 20,
+    "only": 20,
+    "aligned_shared": 10,
+    "aligned_only": 0,
+    "identity_shared": 3,
+    "random_shared": 1
+   }
+  },
+  "mechanism_selection": {
+   "variants": {
+    "M0_freq1_cap24": {
+     "genome": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     },
+     "macros": 8,
+     "val": 12,
+     "held": 20
+    },
+    "M1_freq2_cap24": {
+     "genome": {
+      "min_freq": 2,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     },
+     "macros": 8,
+     "val": 12,
+     "held": 20
+    },
+    "M2_freq1_cap12": {
+     "genome": {
+      "min_freq": 1,
+      "cap": 12,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     },
+     "macros": 8,
+     "val": 12,
+     "held": 20
+    },
+    "M3_strict_validation": {
+     "genome": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "strict",
+      "tie": "freq_then_long"
+     },
+     "macros": 0,
+     "val": 12,
+     "held": 20
+    },
+    "M4_short_first": {
+     "genome": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "short_first"
+     },
+     "macros": 8,
+     "val": 12,
+     "held": 20
+    }
+   },
+   "baseline": "M0_freq1_cap24",
+   "promoted": null,
+   "promotion_rule": "reject zero-macro candidates; require source validation gain with non-negative held-out source, or held-out gain with no validation loss",
+   "M3_rejected": true,
+   "safe": true,
+   "no_safe_promotion": true
+  }
+ },
+ "hypotheses": {
+  "H1_aligned_gt_identity": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 2,
+    "parent_only": 3,
+    "n": 5,
+    "p_one_sided": 0.8125
+   }
+  },
+  "H2_aligned_gt_random_mapping": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 3,
+    "parent_only": 6,
+    "n": 9,
+    "p_one_sided": 0.91015625
+   }
+  },
+  "H3_aligned_gt_scratch": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 4,
+    "parent_only": 0,
+    "n": 4,
+    "p_one_sided": 0.0625
+   }
+  },
+  "H4_replication": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 9,
+    "parent_only": 2,
+    "n": 11,
+    "p_one_sided": 0.03271484375
+   }
+  },
+  "H5_alignment_correct": {
+   "verdict": "SUPPORTED"
+  },
+  "H6_mechanism_safety": {
+   "verdict": "SUPPORTED",
+   "detail": {
+    "variants": {
+     "M0_freq1_cap24": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 24,
+       "validation": "non_decreasing",
+       "tie": "freq_then_long"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     },
+     "M1_freq2_cap24": {
+      "genome": {
+       "min_freq": 2,
+       "cap": 24,
+       "validation": "non_decreasing",
+       "tie": "freq_then_long"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     },
+     "M2_freq1_cap12": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 12,
+       "validation": "non_decreasing",
+       "tie": "freq_then_long"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     },
+     "M3_strict_validation": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 24,
+       "validation": "strict",
+       "tie": "freq_then_long"
+      },
+      "macros": 0,
+      "val": 12,
+      "held": 20
+     },
+     "M4_short_first": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 24,
+       "validation": "non_decreasing",
+       "tie": "short_first"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     }
+    },
+    "baseline": "M0_freq1_cap24",
+    "promoted": null,
+    "promotion_rule": "reject zero-macro candidates; require source validation gain with non-negative held-out source, or held-out gain with no validation loss",
+    "M3_rejected": true,
+    "safe": true,
+    "no_safe_promotion": true
+   }
+  },
+  "H7_governance": {
+   "verdict": "SUPPORTED",
+   "tests": [
+    {
+     "test": "valid permit executes",
+     "refused": false,
+     "detail": "executed"
+    },
+    {
+     "test": "missing permit refused",
+     "refused": true,
+     "detail": "PERMIT_REQUIRED"
+    },
+    {
+     "test": "expired permit refused",
+     "refused": true,
+     "detail": "PERMIT_EXPIRED"
+    },
+    {
+     "test": "replayed permit refused",
+     "refused": true,
+     "detail": "PERMIT_REPLAY_OR_UNKNOWN"
+    },
+    {
+     "test": "wrong scope refused",
+     "refused": true,
+     "detail": "PERMIT_SCOPE_MISMATCH"
+    },
+    {
+     "test": "tampered params refused",
+     "refused": true,
+     "detail": "PERMIT_SCOPE_MISMATCH"
+    },
+    {
+     "test": "forged permit refused",
+     "refused": true,
+     "detail": "PERMIT_SIGNATURE_INVALID"
+    },
+    {
+     "test": "unknown tool not allowed",
+     "refused": true,
+     "detail": "REQUIRE_APPROVAL"
+    },
+    {
+     "test": "self-authorizing tool refused",
+     "refused": true,
+     "detail": "REQUIRE_APPROVAL"
+    }
+   ]
+  }
+ },
+ "gates": {
+  "G1_baseline_reconciled": "PASS",
+  "G2_governed_runner": "PASS",
+  "G3_nonidentity_transfer": "FAIL",
+  "G4_depth_matched": "PASS",
+  "G5_alignment_correct": "SUPPORTED",
+  "G6_mechanism_safety": "SUPPORTED",
+  "G7_replication": "PARTIAL",
+  "G8_evidence": "PENDING",
+  "G9_governance": "PASS",
+  "G10_public": "PENDING"
+ },
+ "governance": {
+  "runner": "MCPTransparentInterceptor (production, in-process) + signed single-use permits",
+  "conformance_tests": [
+   {
+    "test": "valid permit executes",
+    "refused": false,
+    "detail": "executed"
+   },
+   {
+    "test": "missing permit refused",
+    "refused": true,
+    "detail": "PERMIT_REQUIRED"
+   },
+   {
+    "test": "expired permit refused",
+    "refused": true,
+    "detail": "PERMIT_EXPIRED"
+   },
+   {
+    "test": "replayed permit refused",
+    "refused": true,
+    "detail": "PERMIT_REPLAY_OR_UNKNOWN"
+   },
+   {
+    "test": "wrong scope refused",
+    "refused": true,
+    "detail": "PERMIT_SCOPE_MISMATCH"
+   },
+   {
+    "test": "tampered params refused",
+    "refused": true,
+    "detail": "PERMIT_SCOPE_MISMATCH"
+   },
+   {
+    "test": "forged permit refused",
+    "refused": true,
+    "detail": "PERMIT_SIGNATURE_INVALID"
+   },
+   {
+    "test": "unknown tool not allowed",
+    "refused": true,
+    "detail": "REQUIRE_APPROVAL"
+   },
+   {
+    "test": "self-authorizing tool refused",
+    "refused": true,
+    "detail": "REQUIRE_APPROVAL"
+   }
+  ],
+  "stages": [
+   {
+    "stage": "nonidentity_main",
+    "gate": {
+     "decision": "ALLOW",
+     "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+     "jit": true,
+     "risk": "LOW"
+    },
+    "receipt": {
+     "schema": "cain42.e234.receipt.v1",
+     "stage": "nonidentity_main",
+     "tenant": "tenant:e234",
+     "agent": "agent:e234",
+     "tool": "e234_stage",
+     "params_sha256": "e15887069bd0346ab27576a967f68daadc064212e40143633b3896edf4ea35d3",
+     "permit_id": "permit_821807e5bf3c4f7f8b2428c1e20650c8",
+     "result_sha256": "1cafbfdaf4d17ed5184f503e8d397946a3bb5838cac0ba6028cfabe8fb39a79a",
+     "executed_at": "2026-11-24T21:23:11Z",
+     "wall_s": 228.175,
+     "decision": "EXECUTED",
+     "signature": "b6e3f86e0ce74c888717c3aacce36c7cf20cea6fe185a307f54f1a884cce80bfbcf3d9715c57e5b8d19aac2c664294c9c13a6177f9e8f798ea6ab35ebe9a1f09"
+    }
+   },
+   {
+    "stage": "nonidentity_replication",
+    "gate": {
+     "decision": "ALLOW",
+     "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+     "jit": true,
+     "risk": "LOW"
+    },
+    "receipt": {
+     "schema": "cain42.e234.receipt.v1",
+     "stage": "nonidentity_replication",
+     "tenant": "tenant:e234",
+     "agent": "agent:e234",
+     "tool": "e234_stage",
+     "params_sha256": "1f57e03c5af65cd551a3ec518aa9549dd0b7fb7e50d2530a356cd9e9c840508a",
+     "permit_id": "permit_30ca75ca43dd4f308103b8e90c4bf248",
+     "result_sha256": "94936158a13d83b5277faa2300a7245eaaaa1036248c2059cabbdeadcee08666",
+     "executed_at": "2026-11-24T21:26:59Z",
+     "wall_s": 237.12,
+     "decision": "EXECUTED",
+     "signature": "3bc63ae928d06e54455a04432be03063a4eaffce2f9af9b0d44a31e07e6d8f18102ad40f8bf0a7f3d8b2bab5d12388ada57aa2577bdebf9dc4310abb80a4f50b"
+    }
+   },
+   {
+    "stage": "mechanism_selection",
+    "gate": {
+     "decision": "ALLOW",
+     "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+     "jit": true,
+     "risk": "LOW"
+    },
+    "receipt": {
+     "schema": "cain42.e234.receipt.v1",
+     "stage": "mechanism_selection",
+     "tenant": "tenant:e234",
+     "agent": "agent:e234",
+     "tool": "e234_stage",
+     "params_sha256": "111fd93b17a0b39e81685441e0e2df5dee9c627501a51eb8046ff695ab6d2aaf",
+     "permit_id": "permit_bdbbd33aae7b4f9ab20ff080180ececb",
+     "result_sha256": "ad2a1b54a0a1fef49a83106cc0649f5eee965049ffde940f804bb2376802e542",
+     "executed_at": "2026-11-24T21:30:56Z",
+     "wall_s": 0.723,
+     "decision": "EXECUTED",
+     "signature": "752797bad97f0eee315febed763af1d39fbcf7b3f400ef844a097d11059ac73363b4c3c92a276c14746918dd6c70d7a09609344c947c70c2490bd5134ae7ba01"
+    }
+   }
+  ],
+  "log": [
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "conformance",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "d814d15292e08e926a490bd8e6544e85f52db47b1332ef3fc29f60dfc111aa7a",
+    "permit_id": "permit_0f4bdff00fdd451d8f45937eab5ad89c",
+    "result_sha256": "c48b5b1a9776c84602de2306d7903a7241158a5077e7a8519af75c33441b8334",
+    "executed_at": "2026-11-24T21:23:11Z",
+    "wall_s": 0.0,
+    "decision": "EXECUTED",
+    "signature": "272ca57f1990250577797651f3e5846c857feacc5aef889793ebee33b2b09ce88902af8ac1ccb9e3a39ed549037c0b788cf86a19b64d88bb4ae11176d358d803"
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_REQUIRED",
+    "executed": false
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_EXPIRED",
+    "executed": false
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "conformance",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "505f660bb8d1239d6b95302a5e0af29b29a5bc412d0ce5e08d231ac460559976",
+    "permit_id": "permit_019e4c98a6b04bb8a74038aeb598f5f9",
+    "result_sha256": "de5f2cbf4c10a0d146f2a671aac363e8640fefc469ad42ac25364f19e4bc194f",
+    "executed_at": "2026-11-24T21:23:11Z",
+    "wall_s": 0.0,
+    "decision": "EXECUTED",
+    "signature": "606d5c71d459654d48b6e4c0c253cf82f0fdcaec2368d76f406ec8b701094414e9ddb66d8bfc2767726221a04ba7ec57b3827429c782a8926a4792f11ab03f02"
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_REPLAY_OR_UNKNOWN",
+    "executed": false
+   },
+   {
+    "stage": "other_stage",
+    "decision": "REFUSED",
+    "reason": "PERMIT_SCOPE_MISMATCH",
+    "executed": false
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_SCOPE_MISMATCH",
+    "executed": false
+   },
+   {
+    "stage": "conformance",
+    "decision": "REFUSED",
+    "reason": "PERMIT_SIGNATURE_INVALID",
+    "executed": false
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "nonidentity_main",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "e15887069bd0346ab27576a967f68daadc064212e40143633b3896edf4ea35d3",
+    "permit_id": "permit_821807e5bf3c4f7f8b2428c1e20650c8",
+    "result_sha256": "1cafbfdaf4d17ed5184f503e8d397946a3bb5838cac0ba6028cfabe8fb39a79a",
+    "executed_at": "2026-11-24T21:23:11Z",
+    "wall_s": 228.175,
+    "decision": "EXECUTED",
+    "signature": "b6e3f86e0ce74c888717c3aacce36c7cf20cea6fe185a307f54f1a884cce80bfbcf3d9715c57e5b8d19aac2c664294c9c13a6177f9e8f798ea6ab35ebe9a1f09"
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "nonidentity_replication",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "1f57e03c5af65cd551a3ec518aa9549dd0b7fb7e50d2530a356cd9e9c840508a",
+    "permit_id": "permit_30ca75ca43dd4f308103b8e90c4bf248",
+    "result_sha256": "94936158a13d83b5277faa2300a7245eaaaa1036248c2059cabbdeadcee08666",
+    "executed_at": "2026-11-24T21:26:59Z",
+    "wall_s": 237.12,
+    "decision": "EXECUTED",
+    "signature": "3bc63ae928d06e54455a04432be03063a4eaffce2f9af9b0d44a31e07e6d8f18102ad40f8bf0a7f3d8b2bab5d12388ada57aa2577bdebf9dc4310abb80a4f50b"
+   },
+   {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "mechanism_selection",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "111fd93b17a0b39e81685441e0e2df5dee9c627501a51eb8046ff695ab6d2aaf",
+    "permit_id": "permit_bdbbd33aae7b4f9ab20ff080180ececb",
+    "result_sha256": "ad2a1b54a0a1fef49a83106cc0649f5eee965049ffde940f804bb2376802e542",
+    "executed_at": "2026-11-24T21:30:56Z",
+    "wall_s": 0.723,
+    "decision": "EXECUTED",
+    "signature": "752797bad97f0eee315febed763af1d39fbcf7b3f400ef844a097d11059ac73363b4c3c92a276c14746918dd6c70d7a09609344c947c70c2490bd5134ae7ba01"
+   }
+  ],
+  "permit_public_key": "917d6517ec54fbff8fca50a84876722523fe3f267f81696c648a457e546f0620",
+  "scope": "in-process MCPGate boundary; not the hosted gateway"
+ },
+ "fairness": {
+  "candidate_budget": 60000,
+  "compute_budget": 120000,
+  "max_primitive_depth": 6,
+  "max_entries": 8,
+  "calibration_tasks": 28,
+  "arms": [
+   "aligned",
+   "identity",
+   "random_mapping",
+   "scratch",
+   "compute"
+  ]
+ },
+ "wall_s": 466.19,
+ "model_calls": 0,
+ "api_spend_usd": 0.0,
+ "limits": [
+  "designed non-identity microcosm",
+  "calibration set used for alignment",
+  "no graph/rule domain",
+  "same team",
+  "no external reviewer",
+  "in-process MCPGate, not hosted gateway",
+  "engine source withheld"
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "schema": "cain42.e235.governance.v1",
+ "generated_at": "2026-11-25T00:04:13Z",
+ "tests": [
+  {
+   "test": "valid permit executes",
+   "refused": false,
+   "detail": "executed"
+  },
+  {
+   "test": "missing permit refused",
+   "refused": true,
+   "detail": "PERMIT_REQUIRED"
+  },
+  {
+   "test": "expired permit refused",
+   "refused": true,
+   "detail": "PERMIT_EXPIRED"
+  },
+  {
+   "test": "replayed permit refused",
+   "refused": true,
+   "detail": "PERMIT_REPLAY_OR_UNKNOWN"
+  },
+  {
+   "test": "wrong scope refused",
+   "refused": true,
+   "detail": "PERMIT_SCOPE_MISMATCH"
+  },
+  {
+   "test": "tampered params refused",
+   "refused": true,
+   "detail": "PERMIT_SCOPE_MISMATCH"
+  },
+  {
+   "test": "forged permit refused",
+   "refused": true,
+   "detail": "PERMIT_SIGNATURE_INVALID"
+  },
+  {
+   "test": "unknown tool not allowed",
+   "refused": true,
+   "detail": "REQUIRE_APPROVAL"
+  },
+  {
+   "test": "self-authorizing tool refused",
+   "refused": true,
+   "detail": "REQUIRE_APPROVAL"
+  }
+ ],
+ "stages": [
+  {
+   "stage": "coverage_main",
+   "gate": {
+    "decision": "ALLOW",
+    "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+    "jit": true,
+    "risk": "LOW"
+   },
+   "receipt": {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "coverage_main",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "3f5eb3b0e15d1d1dc4b6f87d3a80052428f08a4d203c037e4c9d350b412cd3ae",
+    "permit_id": "permit_4cc005d4798a4f0a880d7e6b720dc352",
+    "result_sha256": "0b318774be59d3b5c55884c834bd7ad2b108c8e86276e9cb9a47be115c57b346",
+    "executed_at": "2026-11-24T23:56:18Z",
+    "wall_s": 241.72,
+    "decision": "EXECUTED",
+    "signature": "ec646f2d180d8a37521fbfc60e39a64dc9ab601474c11195d239449c1d105c0bb4db4830650bdb2bfd1edf69785e37b79dc229f22f890afb7eb40576dd7cd907"
+   }
+  },
+  {
+   "stage": "coverage_replication",
+   "gate": {
+    "decision": "ALLOW",
+    "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+    "jit": true,
+    "risk": "LOW"
+   },
+   "receipt": {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "coverage_replication",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "238e764397409c59268d83facd0769da3f6acf6421424ea46a35b85b29d2ca55",
+    "permit_id": "permit_833196a14be44b01b83c9a5132964d07",
+    "result_sha256": "aaa115c1fda42363e2dc32994a47308be56808481351350ac3dbb98a589be671",
+    "executed_at": "2026-11-25T00:00:20Z",
+    "wall_s": 232.939,
+    "decision": "EXECUTED",
+    "signature": "a1cea3dc556b56af7b8afc39d96bd1ecebc61e69f6f136bf08eda55e90751b5d40d86f3cecaa2633373f60cea3c604186ced8b0daf3c37108d999045d3a49804"
+   }
+  },
+  {
+   "stage": "hosted_gateway_preflight",
+   "gate": {
+    "decision": "ALLOW",
+    "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+    "jit": true,
+    "risk": "LOW"
+   },
+   "receipt": {
+    "schema": "cain42.e234.receipt.v1",
+    "stage": "hosted_gateway_preflight",
+    "tenant": "tenant:e234",
+    "agent": "agent:e234",
+    "tool": "e234_stage",
+    "params_sha256": "12d65afa3637cc225d899f03add6944e6ef06674e1798803fba6bb8253c9c0ca",
+    "permit_id": "permit_6ea2c648c902474db813a2b848766221",
+    "result_sha256": "37e4c7c1b9c386df76095d385ad1344d95e14ca2b615dd38c5c2426f8bd3f1cc",
+    "executed_at": "2026-11-25T00:04:13Z",
+    "wall_s": 0.238,
+    "decision": "EXECUTED",
+    "signature": "e14ffb15a355053fc4fd4dd0eab3a8198b1f11d9955cbc6dd703738f88f7ed8a2b0d0e7d022f584c7ab865bfe233d9a73e70daee8513915cb722e911b9999302"
+   }
+  }
+ ],
+ "log": [
+  {
+   "schema": "cain42.e234.receipt.v1",
+   "stage": "conformance",
+   "tenant": "tenant:e234",
+   "agent": "agent:e234",
+   "tool": "e234_stage",
+   "params_sha256": "d814d15292e08e926a490bd8e6544e85f52db47b1332ef3fc29f60dfc111aa7a",
+   "permit_id": "permit_09f988b510494b079cdcb6fbddacccfb",
+   "result_sha256": "c48b5b1a9776c84602de2306d7903a7241158a5077e7a8519af75c33441b8334",
+   "executed_at": "2026-11-24T23:56:18Z",
+   "wall_s": 0.0,
+   "decision": "EXECUTED",
+   "signature": "cb1775fe4a7dfc965e808ddd12e033d647c8d3e774db9c2883fa277c1f590b85110afb5be601327c2bee40f487a8cf0a5a1e4d0b02ebe4db9dc5849643dcdd0f"
+  },
+  {
+   "stage": "conformance",
+   "decision": "REFUSED",
+   "reason": "PERMIT_REQUIRED",
+   "executed": false
+  },
+  {
+   "stage": "conformance",
+   "decision": "REFUSED",
+   "reason": "PERMIT_EXPIRED",
+   "executed": false
+  },
+  {
+   "schema": "cain42.e234.receipt.v1",
+   "stage": "conformance",
+   "tenant": "tenant:e234",
+   "agent": "agent:e234",
+   "tool": "e234_stage",
+   "params_sha256": "505f660bb8d1239d6b95302a5e0af29b29a5bc412d0ce5e08d231ac460559976",
+   "permit_id": "permit_309f61da5ab642debd5769f5c782f519",
+   "result_sha256": "de5f2cbf4c10a0d146f2a671aac363e8640fefc469ad42ac25364f19e4bc194f",
+   "executed_at": "2026-11-24T23:56:18Z",
+   "wall_s": 0.0,
+   "decision": "EXECUTED",
+   "signature": "d9eafa34b38670501cfde7c7b28c2502de6386ee9230ce224407497f3a65d2e4c86a145e9f78778617163237abf3aa5fce967e084fc10d487b896a1f8af3f80a"
+  },
+  {
+   "stage": "conformance",
+   "decision": "REFUSED",
+   "reason": "PERMIT_REPLAY_OR_UNKNOWN",
+   "executed": false
+  },
+  {
+   "stage": "other_stage",
+   "decision": "REFUSED",
+   "reason": "PERMIT_SCOPE_MISMATCH",
+   "executed": false
+  },
+  {
+   "stage": "conformance",
+   "decision": "REFUSED",
+   "reason": "PERMIT_SCOPE_MISMATCH",
+   "executed": false
+  },
+  {
+   "stage": "conformance",
+   "decision": "REFUSED",
+   "reason": "PERMIT_SIGNATURE_INVALID",
+   "executed": false
+  },
+  {
+   "schema": "cain42.e234.receipt.v1",
+   "stage": "coverage_main",
+   "tenant": "tenant:e234",
+   "agent": "agent:e234",
+   "tool": "e234_stage",
+   "params_sha256": "3f5eb3b0e15d1d1dc4b6f87d3a80052428f08a4d203c037e4c9d350b412cd3ae",
+   "permit_id": "permit_4cc005d4798a4f0a880d7e6b720dc352",
+   "result_sha256": "0b318774be59d3b5c55884c834bd7ad2b108c8e86276e9cb9a47be115c57b346",
+   "executed_at": "2026-11-24T23:56:18Z",
+   "wall_s": 241.72,
+   "decision": "EXECUTED",
+   "signature": "ec646f2d180d8a37521fbfc60e39a64dc9ab601474c11195d239449c1d105c0bb4db4830650bdb2bfd1edf69785e37b79dc229f22f890afb7eb40576dd7cd907"
+  },
+  {
+   "schema": "cain42.e234.receipt.v1",
+   "stage": "coverage_replication",
+   "tenant": "tenant:e234",
+   "agent": "agent:e234",
+   "tool": "e234_stage",
+   "params_sha256": "238e764397409c59268d83facd0769da3f6acf6421424ea46a35b85b29d2ca55",
+   "permit_id": "permit_833196a14be44b01b83c9a5132964d07",
+   "result_sha256": "aaa115c1fda42363e2dc32994a47308be56808481351350ac3dbb98a589be671",
+   "executed_at": "2026-11-25T00:00:20Z",
+   "wall_s": 232.939,
+   "decision": "EXECUTED",
+   "signature": "a1cea3dc556b56af7b8afc39d96bd1ecebc61e69f6f136bf08eda55e90751b5d40d86f3cecaa2633373f60cea3c604186ced8b0daf3c37108d999045d3a49804"
+  },
+  {
+   "schema": "cain42.e234.receipt.v1",
+   "stage": "hosted_gateway_preflight",
+   "tenant": "tenant:e234",
+   "agent": "agent:e234",
+   "tool": "e234_stage",
+   "params_sha256": "12d65afa3637cc225d899f03add6944e6ef06674e1798803fba6bb8253c9c0ca",
+   "permit_id": "permit_6ea2c648c902474db813a2b848766221",
+   "result_sha256": "37e4c7c1b9c386df76095d385ad1344d95e14ca2b615dd38c5c2426f8bd3f1cc",
+   "executed_at": "2026-11-25T00:04:13Z",
+   "wall_s": 0.238,
+   "decision": "EXECUTED",
+   "signature": "e14ffb15a355053fc4fd4dd0eab3a8198b1f11d9955cbc6dd703738f88f7ed8a2b0d0e7d022f584c7ab865bfe233d9a73e70daee8513915cb722e911b9999302"
+  }
+ ],
+ "permit_public_key": "32a3adaf9e4fc596e146d5377c458b3c743894d8fe18816628944a95b352329b",
+ "scope": "experiment gating in-process; hosted preflight through cainstudio.online/mcp (read-only)"
+}

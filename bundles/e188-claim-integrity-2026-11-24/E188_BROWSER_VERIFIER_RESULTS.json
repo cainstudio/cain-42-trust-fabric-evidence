@@ -1,0 +1,293 @@
+{
+ "schema": "cain42.e188.browser_verifier_results.v1",
+ "generated_at": "2026-11-24T16:50:28.395Z",
+ "runtime": "node v22.22.1 · WebCrypto Ed25519",
+ "signed_body_sha256": "744e9cd2fbffd513f42b6765a5fa6e6079ea10d174a88819919f40c8fe34ea53",
+ "body_matches_manifest": true,
+ "signature_ok": true,
+ "file_hashes_ok": true,
+ "file_checks": [
+  {
+   "file": "E184_PREREGISTRATION.json",
+   "ok": true,
+   "sha256": "d6d9d1e6ad3a43a65fe6dcd1333c23d5af1606dac2514de06138132e270338e2"
+  },
+  {
+   "file": "E184_PREREGISTRATION_FREEZE.json",
+   "ok": true,
+   "sha256": "696a485f7491f07be4fd41cf9f1393d067b20f59934b8c55fc840a18c5c03af0"
+  },
+  {
+   "file": "E184_RUN_REPORT.json",
+   "ok": true,
+   "sha256": "395dc68f3ffd227951935718e61b231a81a940e9f9b131768e1ce4a8bcc178f0"
+  },
+  {
+   "file": "E184_SEALED_TASKS.json",
+   "ok": true,
+   "sha256": "5588ff1c74a3c9bbe4a1d35701839fa8d6bf7a28bd38fd652fb4e0770839bd24"
+  },
+  {
+   "file": "E184_HYPOTHESIS_RESULTS.json",
+   "ok": true,
+   "sha256": "c92bfd92e6e925b4bda27d9278e227192557542eb158fd8d978e26355975c491"
+  },
+  {
+   "file": "E184_ERRATA.md",
+   "ok": true,
+   "sha256": "5f46b5cd82b9291dbf86c616bb9997628ece580d7baf46cc504f891768c03bac"
+  }
+ ],
+ "per_step_ok": true,
+ "per_step_checks": [
+  {
+   "rep": "rep1",
+   "step": "G1 vs G0",
+   "ok": true,
+   "computed": {
+    "child_only": 12,
+    "parent_only": 0,
+    "n": 12,
+    "p_one_sided": 0.000244140625
+   },
+   "recorded": {
+    "child_only": 12,
+    "parent_only": 0,
+    "n": 12,
+    "p_one_sided": 0.000244140625,
+    "step": "G1 vs G0"
+   }
+  },
+  {
+   "rep": "rep1",
+   "step": "G2 vs G1",
+   "ok": true,
+   "computed": {
+    "child_only": 13,
+    "parent_only": 0,
+    "n": 13,
+    "p_one_sided": 0.0001220703125
+   },
+   "recorded": {
+    "child_only": 13,
+    "parent_only": 0,
+    "n": 13,
+    "p_one_sided": 0.0001220703125,
+    "step": "G2 vs G1"
+   }
+  },
+  {
+   "rep": "rep1",
+   "step": "G3 vs G2",
+   "ok": true,
+   "computed": {
+    "child_only": 3,
+    "parent_only": 0,
+    "n": 3,
+    "p_one_sided": 0.125
+   },
+   "recorded": {
+    "child_only": 3,
+    "parent_only": 0,
+    "n": 3,
+    "p_one_sided": 0.125,
+    "step": "G3 vs G2"
+   }
+  },
+  {
+   "rep": "rep1",
+   "step": "G4 vs G3",
+   "ok": true,
+   "computed": {
+    "child_only": 2,
+    "parent_only": 0,
+    "n": 2,
+    "p_one_sided": 0.25
+   },
+   "recorded": {
+    "child_only": 2,
+    "parent_only": 0,
+    "n": 2,
+    "p_one_sided": 0.25,
+    "step": "G4 vs G3"
+   }
+  },
+  {
+   "rep": "rep2",
+   "step": "G1 vs G0",
+   "ok": true,
+   "computed": {
+    "child_only": 20,
+    "parent_only": 0,
+    "n": 20,
+    "p_one_sided": 9.5367431640625e-7
+   },
+   "recorded": {
+    "child_only": 20,
+    "parent_only": 0,
+    "n": 20,
+    "p_one_sided": 9.5367431640625e-7,
+    "step": "G1 vs G0"
+   }
+  },
+  {
+   "rep": "rep2",
+   "step": "G2 vs G1",
+   "ok": true,
+   "computed": {
+    "child_only": 7,
+    "parent_only": 0,
+    "n": 7,
+    "p_one_sided": 0.0078125
+   },
+   "recorded": {
+    "child_only": 7,
+    "parent_only": 0,
+    "n": 7,
+    "p_one_sided": 0.0078125,
+    "step": "G2 vs G1"
+   }
+  },
+  {
+   "rep": "rep2",
+   "step": "G3 vs G2",
+   "ok": true,
+   "computed": {
+    "child_only": 3,
+    "parent_only": 0,
+    "n": 3,
+    "p_one_sided": 0.125
+   },
+   "recorded": {
+    "child_only": 3,
+    "parent_only": 0,
+    "n": 3,
+    "p_one_sided": 0.125,
+    "step": "G3 vs G2"
+   }
+  },
+  {
+   "rep": "rep2",
+   "step": "G4 vs G3",
+   "ok": true,
+   "computed": {
+    "child_only": 0,
+    "parent_only": 0,
+    "n": 0,
+    "p_one_sided": 1
+   },
+   "recorded": {
+    "child_only": 0,
+    "parent_only": 0,
+    "n": 0,
+    "p_one_sided": 1,
+    "step": "G4 vs G3"
+   }
+  },
+  {
+   "rep": "rep3",
+   "step": "G1 vs G0",
+   "ok": true,
+   "computed": {
+    "child_only": 6,
+    "parent_only": 0,
+    "n": 6,
+    "p_one_sided": 0.015625
+   },
+   "recorded": {
+    "child_only": 6,
+    "parent_only": 0,
+    "n": 6,
+    "p_one_sided": 0.015625,
+    "step": "G1 vs G0"
+   }
+  },
+  {
+   "rep": "rep3",
+   "step": "G2 vs G1",
+   "ok": true,
+   "computed": {
+    "child_only": 3,
+    "parent_only": 0,
+    "n": 3,
+    "p_one_sided": 0.125
+   },
+   "recorded": {
+    "child_only": 3,
+    "parent_only": 0,
+    "n": 3,
+    "p_one_sided": 0.125,
+    "step": "G2 vs G1"
+   }
+  },
+  {
+   "rep": "rep3",
+   "step": "G3 vs G2",
+   "ok": true,
+   "computed": {
+    "child_only": 1,
+    "parent_only": 0,
+    "n": 1,
+    "p_one_sided": 0.5
+   },
+   "recorded": {
+    "child_only": 1,
+    "parent_only": 0,
+    "n": 1,
+    "p_one_sided": 0.5,
+    "step": "G3 vs G2"
+   }
+  },
+  {
+   "rep": "rep3",
+   "step": "G4 vs G3",
+   "ok": true,
+   "computed": {
+    "child_only": 0,
+    "parent_only": 0,
+    "n": 0,
+    "p_one_sided": 1
+   },
+   "recorded": {
+    "child_only": 0,
+    "parent_only": 0,
+    "n": 0,
+    "p_one_sided": 1,
+    "step": "G4 vs G3"
+   }
+  }
+ ],
+ "pooled_ok": true,
+ "pooled": [
+  {
+   "child_only": 38,
+   "parent_only": 0,
+   "n": 38,
+   "p_one_sided": 3.637978807091713e-12
+  },
+  {
+   "child_only": 23,
+   "parent_only": 0,
+   "n": 23,
+   "p_one_sided": 1.1920928955078125e-7
+  }
+ ],
+ "holm_ok": true,
+ "holm": {
+  "G1-G0": 7.275957614183426e-12,
+  "G2-G1": 1.1920928955078125e-7
+ },
+ "strict_ok": true,
+ "strict_curve": [
+  6,
+  14,
+  28,
+  33,
+  34
+ ],
+ "claims_ok": true,
+ "claims_count": 7,
+ "forbidden_count": 7,
+ "all_ok": true,
+ "note": "Record-level WebCrypto verification; the engine is not re-executed. The browser page uses the same API."
+}

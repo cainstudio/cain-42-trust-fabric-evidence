@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.e235.salts.v1",
+ "generated_at": "2026-11-25T00:04:13Z",
+ "salts": {
+  "s_main": "850c90457e63040b5c69e57b337eb3f44e41715cf7806df46591bb990d3579cf",
+  "t_main": "256770f2091a6a57a60675263c06aa6adca29c166719b4c51e157c0dcdea7ace",
+  "s_rep": "c2e1ae788b9675f06160daf771db33ad265764f125b6902f0da99c8aac28feed",
+  "t_rep": "ca1d72c967490e3bc26f2acdb5b763496991d4fb79d82a2ff5cc0ece551b4633"
+ },
+ "salt_commitments_sha256": {
+  "s_main": "0c2d263610ba3127e8cebfcae56b05e40bf84b19df3c544372c1ef4cc0e0de94",
+  "t_main": "0d3448550771fc5a9414bd0f192c81800da47ab5a7624f473e4d10c0812548e4",
+  "s_rep": "56130b342a5adcc59897e816faa99ba44312cf47d0a8e47f854f250cef549d06",
+  "t_rep": "6f1bba3139045e423b30d4477910e8ae65289dcaafc7bb003052bec9ea95f8bc"
+ },
+ "salt_master_commitment_sha256": "2fdbef848745fe14e635b5ac61e01ac648edc4ba53ef4edcb078dda09e98b60e"
+}

@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.e235.omega_seal.v1",
+ "seal_label": "OMEGA-000000169",
+ "seal_number": 169,
+ "verdict": "ALLOWED",
+ "sealed_at": "2026-11-25T00:09:59Z",
+ "merkle_root": "32153acb7b9430acca698f63f69610c88ec3afb86c60c94a7254b4d82799092f",
+ "bundle": "https://clawx.click/evidence/e235-coverage-nonidentity-2026-11-24/"
+}

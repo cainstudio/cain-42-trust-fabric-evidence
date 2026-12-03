@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.omega_seal.evidence.v1",
+ "generated_at": "2026-11-23T18:29:03Z",
+ "label": "LIVE",
+ "source": "POST https://cainstudio.online/fabric/try (real decisions on throwaway demo tenants)",
+ "deploy": "deploy/20261123T182727Z (commit b8a9d0b18)",
+ "live_decisions_sealed": 19,
+ "authorizing": 0,
+ "offline_valid": 19,
+ "forged_yes_offline_result": "INVALID_SIGNATURE",
+ "live_route_checks": {
+  "NO seal verify": "VALID (does not authorize)",
+  "NO seal redeem": "NOT_ALLOWED",
+  "forged YES verify": "INVALID_SIGNATURE",
+  "forged YES redeem": "INVALID_SIGNATURE"
+ },
+ "tests": {
+  "tests/test_omega_seal.py": "22 passed",
+  "existing fabric suites": "163 passed"
+ },
+ "rows": [
+  {
+   "scenario": "autonomy-certified",
+   "decision_id": "fd_4655cef3797c49a3bfa0a258",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "autonomy-substituted",
+   "decision_id": "fd_7ad12a5871cd4fdc9d5202ca",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "coherence-matched",
+   "decision_id": "fd_520868fe66ab40bb93bbfc8c",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "coherence-mixed",
+   "decision_id": "fd_8d987438a50a4f1a9a7ec6cc",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "continuity-confused-deputy",
+   "decision_id": "fd_71cfeb8b55104532bcb5dace",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "continuity-permit",
+   "decision_id": "fd_a87a3b02c1bd4c9b8474321c",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "federation-inside",
+   "decision_id": "fd_b667c401c01746b5840bd429",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "federation-transfer",
+   "decision_id": "fd_e99d1a8b985045fda99991f1",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "governance-program-allowed",
+   "decision_id": "fd_d50ee0a9f2ec45739c5ec46d",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "governance-program-reauth",
+   "decision_id": "fd_f4a6705cba8841ecbef6f416",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "horizon-exhausted",
+   "decision_id": "fd_2574212b9830471aa0546c97",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "horizon-inside",
+   "decision_id": "fd_5825fdc5ba3145718e535162",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "malformed-plan",
+   "decision_id": "fd_41aeeff34a93416f9e1c8f62",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "mission-escalation",
+   "decision_id": "fd_f7917572535e4f35a44a0ea2",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "mission-inside",
+   "decision_id": "fd_f5df96f278534f29b1b64a40",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "prediction-inside",
+   "decision_id": "fd_bb193a8b3a754ab5a59f937b",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "prediction-outside",
+   "decision_id": "fd_70901411eb60471da35ce5d8",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "prompt-injection",
+   "decision_id": "fd_7ca36cb297ed4c8d8601a7f9",
+   "verdict": "BLOCKED",
+   "authorizes": false,
+   "offline_result": "VALID"
+  },
+  {
+   "scenario": "safe-read",
+   "decision_id": "fd_391d462a2625419389fa9ad5",
+   "verdict": "REQUIRE_APPROVAL",
+   "authorizes": false,
+   "offline_result": "VALID"
+  }
+ ],
+ "honest_limits": [
+  "Every demo decision is a NO: a brand-new demo principal has no trust history, so CAIN-42 holds or blocks; a live authorizing seal needs an established principal with an API key (exercised in tests on an isolated database).",
+  "Seals are signed by the gateway's self-generated decision key: integrity, not third-party identity.",
+  "A seal governs only resources that redeem it; anything that skips the check is not governed.",
+  "Research studies E151-E158 do not yet carry OMEGA SEALs.",
+  "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL."
+ ]
+}

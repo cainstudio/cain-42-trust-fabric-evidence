@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e234.preregistration.v1",
+ "evolution": "E234",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-24T21:23:03Z",
+ "head_at_freeze": "e8d5d09560a0be8e109ac296d70b9c6eedff1daf",
+ "questions": [
+  "Can a frozen source knowledge library transfer to a target whose concepts are renamed, reversed and reordered, using a calibration set and no sealed-target leakage?",
+  "Does a corrected mechanism selector reject a degenerate zero-macro candidate and refuse promotion on ties?",
+  "Can every experiment stage be gated by the production MCPGate interceptor and a signed single-use permit?"
+ ],
+ "design": {
+  "source": "Z6 single 2-op chunks; 48 dev, 12 validation, 20 sealed",
+  "target": "Z101 vectors length 6; 20 shared + 20 target-only sealed tasks; 5 examples + 7 held-out; filtered so primitive 60k depth-8 search cannot solve",
+  "transform": "true op permutation + one of four non-identity transforms (rename; rename+reverse chunk; rename+reverse order; rename+both), fixed by the target salt before inference",
+  "calibration": "12 single-op probes + 8 chunk probes + 8 two-chunk probes; used only for alignment, never for sealed selection",
+  "arms": [
+   "aligned",
+   "identity",
+   "random_mapping",
+   "scratch",
+   "compute 2x"
+  ],
+  "budgets": {
+   "candidate_budget": 60000,
+   "compute_budget": 120000,
+   "max_primitive_depth": 6,
+   "max_entries": 8,
+   "macros_from_source": true
+  },
+  "mechanism_rule": "reject zero-macro candidates; require source validation gain with non-negative source held-out, or held-out gain with no validation loss",
+  "governance": "production MCPTransparentInterceptor in-process + Ed25519 single-use permit bound to stage and params"
+ },
+ "hypotheses": {
+  "H1": "aligned > identity",
+  "H2": "aligned > random mapping",
+  "H3": "aligned > scratch",
+  "H4": "replication direction",
+  "H5": "op permutation and transformed macro set inferred correctly",
+  "H6": "M3 rejected and no unsafe promotion",
+  "H7": "all governance conformance tests pass"
+ },
+ "verdict_rule": "NON_IDENTITY_TRANSFER_SUPPORTED iff H1 and H2 and H3 and H4",
+ "engine_sha256": {
+  "e234/engine.py": "666540536b605259c03d6f16ffe00858e3e1fcdef865f00a8061aa04359a1b54",
+  "e234/run.py": "66fd137facdee1698d7cf594e5bd7beeb0c769960efc6d7158d40525816e6ad7",
+  "e234/runner.py": "98ac9e086402e28a0c8f33dfc4d733a5788f11e16739134db0c6a269961a958b"
+ },
+ "salt_commitments_sha256": {
+  "s_main": "d3e9a7b9f6f5e9d2ae9c778eda7c7ddd1ee03216ac5c89353d4ec96c5c67826a",
+  "t_main": "e255f17c419027be7539e5cf525d948635ae0b65069bedb28664cb415a778432",
+  "s_rep": "c6281362af0413205056bcfaa1eeb92aeea482646e5cf68b54eb2cad640be18d",
+  "t_rep": "8b6ff5c8f344e1a52f2114c7a99085d36b17ec6ced0ec1c579e7b4bf66a8dcd0"
+ },
+ "salt_master_commitment_sha256": "914cf9aef361ac46024b88d562e6967a30f2bc286c73c5ab509aa01a8d42d4ec",
+ "limits": [
+  "designed non-identity microcosm",
+  "calibration set used for alignment",
+  "no graph/rule domain",
+  "same team",
+  "no external reviewer",
+  "in-process MCPGate, not hosted gateway",
+  "engine source withheld"
+ ]
+}

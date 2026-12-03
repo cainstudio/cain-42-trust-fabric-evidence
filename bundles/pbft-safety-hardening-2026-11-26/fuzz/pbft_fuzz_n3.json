@@ -1,0 +1,37 @@
+{
+ "all_live_after_fuzz": true,
+ "all_safe": true,
+ "byzantine_member": "n3",
+ "campaigns": [
+  {
+   "byzantine_member": "n3",
+   "findings": [],
+   "mutants": 300,
+   "post_fuzz_request": "ALLOW",
+   "quarantined_by_honest": {
+    "n1": [],
+    "n2": [
+     "n3"
+    ],
+    "n4": [
+     "n3"
+    ]
+   },
+   "rejected_at_parse": 60,
+   "safe": true,
+   "seed": 25,
+   "signed": 205,
+   "view_change_recovery": null,
+   "violations": [],
+   "wire": 95
+  }
+ ],
+ "classification": "EMPIRICALLY TESTED (seeded fuzzing); not a proof",
+ "engine_version": "33.4-production-hardened",
+ "generator": "scripts/cain42_bft/pbft_fuzz.py",
+ "mutants_per_seed": 300,
+ "seeds": [
+  25
+ ],
+ "total_findings": 0
+}

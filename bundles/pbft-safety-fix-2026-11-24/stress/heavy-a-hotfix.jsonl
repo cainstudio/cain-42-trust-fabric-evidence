@@ -1,0 +1,12 @@
+{"seed": 1, "err": [], "allow": 3, "req": 11, "recovered_after": 1, "live": true, "views": [4, 4, 4, 4], "violations": [], "refused": 10}
+{"seed": 2, "err": [], "allow": 7, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": [], "refused": 6}
+{"seed": 3, "err": [], "allow": 3, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 4, 5], "violations": [], "refused": 8}
+{"seed": 4, "err": [], "allow": 5, "req": 11, "recovered_after": 1, "live": true, "views": [2, 2, 2, 2], "violations": [], "refused": 3}
+{"seed": 5, "err": [], "allow": 4, "req": 12, "recovered_after": 2, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 28}
+{"seed": 6, "err": [], "allow": 2, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 7}
+{"seed": 7, "err": [], "allow": 2, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 3}
+{"seed": 8, "err": [], "allow": 1, "req": 11, "recovered_after": 1, "live": true, "views": [4, 4, 4, 4], "violations": [], "refused": 4}
+{"seed": 9, "err": [], "allow": 4, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 10}
+{"seed": 10, "err": [], "allow": 4, "req": 11, "recovered_after": 1, "live": true, "views": [4, 4, 4, 4], "violations": [], "refused": 8}
+{"seed": 11, "err": [], "allow": 4, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 11}
+{"seed": 12, "err": [], "allow": 3, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 9}

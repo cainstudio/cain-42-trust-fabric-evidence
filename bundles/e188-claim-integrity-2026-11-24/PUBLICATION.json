@@ -1,0 +1,101 @@
+{
+ "schema": "cain42.e188.publication.v1",
+ "generated_at": "2026-11-24T16:57:06Z",
+ "merkle_root": "c110b9a7378368daa5c35adaefcd8c78d5d55a8a00b482153a94d97c8912a4e6",
+ "surfaces": {
+  "clawx": "https://clawx.click/evidence/e188-claim-integrity-2026-11-24/",
+  "cainstudio": "https://cainstudio.online/proof/bundle/e188-claim-integrity-2026-11-24/",
+  "mcpgate": "https://mcpgate.online/verify-rsi.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "live_ok": true,
+ "homepages_ok": true,
+ "compounding_ok": true,
+ "hf": "PUSHED",
+ "hf_ok": true,
+ "guard_ok": true,
+ "seal": {
+  "label": "OMEGA-000000141",
+  "verdict": "ALLOWED"
+ },
+ "checks": [
+  {
+   "url": "https://clawx.click/evidence/e188-claim-integrity-2026-11-24/E188_MANIFEST.json",
+   "status": 200,
+   "sha256": "68a6eff34138578681c9ab6cae00ce880d733a7b4e0ceef1daabc206c4a8feef",
+   "ok": true
+  },
+  {
+   "url": "https://cainstudio.online/proof/bundle/e188-claim-integrity-2026-11-24/E188_MANIFEST.json",
+   "status": 200,
+   "sha256": "68a6eff34138578681c9ab6cae00ce880d733a7b4e0ceef1daabc206c4a8feef",
+   "ok": true
+  },
+  {
+   "url": "https://clawx.click/verify-rsi.html",
+   "status": 200,
+   "sha256": "1360dd9e667a6091fead0d189932d85d64ed2391dc5cff0a222bc10a3aa2eed9",
+   "ok": true
+  },
+  {
+   "url": "https://cainstudio.online/verify-rsi.html",
+   "status": 200,
+   "sha256": "32634a162db7b2c45288fb8701d5277db08cd1150f9a2f09a8ec3ddc5c926c30",
+   "ok": true
+  },
+  {
+   "url": "https://mcpgate.online/verify-rsi.html",
+   "status": 200,
+   "sha256": "382c187d52ba6c714dac2e2aa954ada003c5dedf23cb6e1c70866775b7c713f1",
+   "ok": true
+  },
+  {
+   "url": "https://clawx.click/verify-rsi.js",
+   "status": 200,
+   "sha256": "b54d6b1a7a2383e7535055f74b2e9eed7800f43c37f2e68c6cedd3fe5a4e9292",
+   "ok": true
+  },
+  {
+   "url": "https://clawx.click/rsi-claims.json",
+   "status": 200,
+   "sha256": "b9b29838908804e815070b34bf133ab0271fb75f79877660e63b6b81843cb052",
+   "ok": true
+  },
+  {
+   "url": "https://cainstudio.online/rsi-claims.json",
+   "status": 200,
+   "sha256": "b9b29838908804e815070b34bf133ab0271fb75f79877660e63b6b81843cb052",
+   "ok": true
+  },
+  {
+   "url": "https://mcpgate.online/rsi-claims.json",
+   "status": 200,
+   "sha256": "b9b29838908804e815070b34bf133ab0271fb75f79877660e63b6b81843cb052",
+   "ok": true
+  },
+  {
+   "url": "https://clawx.click/",
+   "status": 200,
+   "sha256": "fc77cafc6d423a878b2a106896b25b0ed5925b74642646660077ee45fe21b87f",
+   "ok": true
+  },
+  {
+   "url": "https://cainstudio.online/",
+   "status": 200,
+   "sha256": "dc85b3fb6ad533255820d714440b75ca338daaaf2941cd450af29c338feebe71",
+   "ok": true
+  },
+  {
+   "url": "https://mcpgate.online/",
+   "status": 200,
+   "sha256": "22a6425383e25026d6ee76d1f58eb74a2712515c3ab787fedc30a450b664e7ce",
+   "ok": true
+  },
+  {
+   "url": "https://cainstudio.online/compounding.html",
+   "status": 200,
+   "sha256": "c4d8eb27201a58b8a0f724a843d085dc7fd9a982329bc09ad5b771a1938bacc4",
+   "ok": true
+  }
+ ]
+}

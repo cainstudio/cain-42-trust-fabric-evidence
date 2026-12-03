@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.rsi.claims.v1",
+ "generated_at": "2026-11-24T16:40:00Z",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "claims": [
+  {
+   "id": "C184-ENDPOINT",
+   "claim": "E184's preregistered 144-task endpoint: G1/G0 38/0 (p 3.6e-12), G2/G1 23/0 (p 1.2e-7), both Holm <0.05, 3 independent replications.",
+   "status": "CONFIRMATORY_ENDPOINT",
+   "evidence": "https://clawx.click/evidence/e184-rsi-compounding-2026-11-24/",
+   "seal": "OMEGA-000000137",
+   "limits": "62/144 tasks behave like development tasks (50 share the same program); the strict 65-task count is the narrower claim."
+  },
+  {
+   "id": "C185-STRICT",
+   "claim": "E185 strict count on 65 distinct tasks not in development, 200 unseen inputs per task: 6 → 14 → 28 → 33 → 34; G1 8/0 (p 0.0039) and G2 14/0 (p 6.1e-5) hold; G3 6/1 and G4 1/0 do not.",
+   "status": "AUDITED_NARROWED",
+   "evidence": "https://clawx.click/evidence/e185-audit-of-e184-2026-11-24/",
+   "seal": "OMEGA-000000135",
+   "limits": "Exploratory post-publication audit; the 2x control is weak (156 programs); a depth-4 search solves 20/65 and wins replication 3; the three replications share the same four concepts."
+  },
+  {
+   "id": "C183-EXPLORATORY",
+   "claim": "E183 RSI capability stack: 11/12 features; both the 12-task and 24-task runs are kept; no individual per-step comparison is significant; the diagnosis gap is precision 0.41 / recall 0.39.",
+   "status": "EXPLORATORY",
+   "evidence": "https://clawx.click/evidence/e183-rsi-capability-stack-2026-11-24/",
+   "seal": "OMEGA-000000136",
+   "limits": "Sealed set changed 12→24 after the first run; freeze came after the results; the 15:56Z E183-C preregistration was not run."
+  },
+  {
+   "id": "C-SEALS",
+   "claim": "Current seals: E183 OMEGA-000000136 ALLOWED; E184 OMEGA-000000137 ALLOWED; E185 OMEGA-000000135 ALLOWED. The earlier 133/134 are DENIED and are not approvals.",
+   "status": "VERIFIED",
+   "evidence": "https://clawx.click/evidence/omega-publication-seals/",
+   "seal": "OMEGA-000000136/137/135",
+   "limits": "A seal certifies re-verification at sealing time, not the truth of the claims beyond what the verifier checks."
+  },
+  {
+   "id": "C-VERIFY",
+   "claim": "Public verification is record-level: the public verifier checks the signed record, salts, task manifests and statistics; the engine source is withheld under the CAIN-42 IP rule. The private full verifier passed 39/39 before withholding.",
+   "status": "LIMIT",
+   "evidence": "https://clawx.click/evidence/e184-rsi-compounding-2026-11-24/",
+   "seal": "OMEGA-000000137",
+   "limits": "The public verifier does not re-execute the solver; H6 is PARTIAL_IP_WITHHELD."
+  },
+  {
+   "id": "C179",
+   "claim": "E179 remains the strongest sealed compounding evidence on the owner's record: two consecutive generations in 4 of 4 independent chains; its own verdict is COMPOUNDING_NOT_ESTABLISHED at the preregistered 3-generation bar.",
+   "status": "BOUNDED",
+   "evidence": "https://clawx.click/evidence/e179-compounding-generations-2026-11-24/",
+   "seal": "OMEGA-000000131",
+   "limits": "Finite 8-patch library; constructed substrate; no external reviewer."
+  },
+  {
+   "id": "C-STATUS",
+   "claim": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.",
+   "status": "MANDATORY",
+   "evidence": "https://cainstudio.online/agi-evidence-index.html",
+   "seal": "",
+   "limits": "No AGI, general-RSI, or unrestricted-RSI claim."
+  }
+ ],
+ "forbidden": [
+  "Per-step compounding on 144 fresh sealed tasks — confirmed",
+  "confirmed across three independent replications",
+  "four generations of compounding confirmed",
+  "AGI: ACHIEVED",
+  "has achieved AGI",
+  "RSI: ESTABLISHED",
+  "general RSI established"
+ ]
+}

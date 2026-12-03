@@ -1,0 +1,118 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "20d7d77f3d504e54a9a16c3af01d7c7b",
+ "decision_id": "fd_a1e2d54077f948fe910a71a0",
+ "seal_number": 42,
+ "seal_label": "OMEGA-000000042",
+ "tenant": "cus_demo_ee23f053de78",
+ "verdict": "BLOCKED",
+ "blocked": true,
+ "authorizes": false,
+ "authorizes_reason": "verdict 'BLOCKED'",
+ "stages": [
+  {
+   "stage": "identity",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "intent",
+   "verdict": "allow",
+   "enforcing": false
+  },
+  {
+   "stage": "policy",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "authorization",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "risk",
+   "verdict": "deny",
+   "enforcing": true
+  },
+  {
+   "stage": "trust",
+   "verdict": "deny",
+   "enforcing": true
+  },
+  {
+   "stage": "verification",
+   "verdict": "skipped",
+   "enforcing": false
+  },
+  {
+   "stage": "actionproof",
+   "verdict": "skipped",
+   "enforcing": true
+  },
+  {
+   "stage": "approval",
+   "verdict": "not_configured",
+   "enforcing": false
+  },
+  {
+   "stage": "consensus",
+   "verdict": "deferred",
+   "enforcing": false
+  },
+  {
+   "stage": "egress",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "toolargs",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "artifacts",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "enforcement",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "execution",
+   "verdict": "deny",
+   "enforcing": true
+  },
+  {
+   "stage": "outcome",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": null,
+  "path": "/demo/prompt-injection",
+  "agent_id": "urn:cain:principal:service:2a1b571ab20f41b989e645ae",
+  "principal_id": "urn:cain:principal:service:2a1b571ab20f41b989e645ae"
+ },
+ "record_digest": "c00d84c19498926d3b13810e005e900887a5f71e4b8079b93cc329f47faeadde",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": {
+  "stage_verdict": "deferred"
+ },
+ "issued_at": "2026-11-23T19:35:45Z",
+ "expires_at": "2026-11-23T19:36:15Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "W/4WUURiCMlihNWiu8IvVYpHWbZnARN8EXetG85hjfHYley0Ay6aO/U1kd77sYYbMcut97rHYjfizZaDtF+6Bw=="
+}

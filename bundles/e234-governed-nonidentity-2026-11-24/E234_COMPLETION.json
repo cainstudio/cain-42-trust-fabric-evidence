@@ -1,0 +1,32 @@
+{
+ "schema": "cain42.e234.completion.v1",
+ "generated_at": "2026-11-24T21:33:00Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "passed": [
+  "governed runner 9/9",
+  "mechanism selector rejects M3 and no unsafe promotion",
+  "alignment inference exact on both salts"
+ ],
+ "failed": [
+  "non-identity transfer main salt",
+  "replication random-mapping contrast"
+ ],
+ "partial": [
+  "replication aligned-vs-identity direction"
+ ],
+ "blocked": [
+  "external benchmarks",
+  "external reviewer",
+  "hosted MCPGate routing"
+ ],
+ "limits": [
+  "designed non-identity microcosm",
+  "calibration set used for alignment",
+  "no graph/rule domain",
+  "same team",
+  "no external reviewer",
+  "in-process MCPGate, not hosted gateway",
+  "engine source withheld"
+ ]
+}

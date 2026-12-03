@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "aa9d2f5cb6c843b1becefe9832e724c3",
+ "decision_id": "fd_8412250787fb4e82acdd9d91",
+ "seal_number": 39,
+ "seal_label": "OMEGA-000000039",
+ "tenant": "cus_demo_e42_f5e080a72f55",
+ "verdict": "ALLOWED",
+ "blocked": false,
+ "authorizes": true,
+ "authorizes_reason": "every stage passed; recorded and signed",
+ "stages": [
+  {
+   "stage": "counterfactual",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "mission_authorize",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verification_quorum",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "proof_invalidation_check",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "mission_commit",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "e42.governed_tool",
+  "path": "inventory/widget",
+  "agent_id": "demo-e42",
+  "principal_id": "demo-e42"
+ },
+ "record_digest": "229d232cb86b4b1ca97f6684f3eee82c91df5246414a27f98b3c97055abf3cb8",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-11-23T19:35:08Z",
+ "expires_at": "2026-11-23T19:35:38Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "vBWeDKn1+POUamrZZF1qEEFjK9csIrfYrYmKJWkiIYHkvNKE0+LnhF3PfbomaoNvt3FOvgTdOSkG9riOHay1Cw=="
+}

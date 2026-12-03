@@ -1,0 +1,14 @@
+{"seed": 1, "err": ["TimeoutError"], "allow": 6, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": [], "refused": 0}
+{"seed": 2, "err": [], "allow": 8, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": [], "refused": 0}
+{"seed": 3, "err": [], "allow": 8, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": [], "refused": 0}
+{"seed": 4, "err": [], "allow": 6, "req": 11, "recovered_after": 1, "live": true, "views": [2, 2, 2, 2], "violations": [], "refused": 0}
+{"seed": 5, "err": [], "allow": 9, "req": 11, "recovered_after": 1, "live": true, "views": [2, 2, 2, 2], "violations": [], "refused": 0}
+{"seed": 6, "err": [], "allow": 6, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": [], "refused": 0}
+{"seed": 7, "err": [], "allow": 5, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 0}
+{"seed": 8, "err": [], "allow": 9, "req": 11, "recovered_after": 1, "live": true, "views": [4, 4, 4, 4], "violations": [], "refused": 0}
+{"seed": 9, "err": [], "allow": 6, "req": 11, "recovered_after": 1, "live": true, "views": [5, 5, 5, 5], "violations": [], "refused": 0}
+{"seed": 10, "err": [], "allow": 7, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": [], "refused": 0}
+{"seed": 11, "err": [], "allow": 9, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": ["PROPERTY-001 same commit_index => same application state", "PROPERTY-001 no conflicting commit"], "refused": 0}
+{"seed": 12, "err": [], "allow": 8, "req": 11, "recovered_after": 1, "live": true, "views": [4, 4, 4, 4], "violations": [], "refused": 0}
+{"seed": 13, "err": [], "allow": 8, "req": 11, "recovered_after": 1, "live": true, "views": [3, 3, 3, 3], "violations": [], "refused": 0}
+{"seed": 14, "err": [], "allow": 5, "req": 11, "recovered_after": 1, "live": true, "views": [6, 6, 6, 6], "violations": [], "refused": 0}

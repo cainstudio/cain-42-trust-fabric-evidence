@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.e234.publication.v1",
+ "evolution": "E234",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-24T21:35:57Z",
+ "merkle_root": "88edd9919c58af726dabb047768ae9a8d02be9f0fa1aba61d1aa4be189d9bfc9",
+ "seal": "OMEGA-000000165",
+ "seal_verdict": "ALLOWED",
+ "audit_only": false,
+ "supersedes": "OMEGA-000000164 (verifier task-count check added before publication)",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e234.html",
+  "mcpgate": "https://mcpgate.online/e234.html",
+  "clawx": "https://clawx.click/e234.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e234_offline.py",
+ "verifier_checks": "37/37",
+ "tamper": "12/12 rejected",
+ "limits": [
+  "designed non-identity microcosm",
+  "main NOT_SUPPORTED",
+  "alignment correct",
+  "in-process MCPGate, not hosted",
+  "no external reviewer",
+  "engine source withheld"
+ ]
+}

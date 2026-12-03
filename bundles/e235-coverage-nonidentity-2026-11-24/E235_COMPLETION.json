@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.e235.completion.v1",
+ "generated_at": "2026-11-25T00:06:32Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "passed": [
+  "H1 aligned>identity (main 18/1)",
+  "H2 aligned>random (18/0)",
+  "H3 aligned>scratch (20/0)",
+  "H4 replication (19/0, 17/0)",
+  "H6 hosted stage (HTTP 200/200, 105 services)",
+  "H7 governance 9/9"
+ ],
+ "failed": [
+  "H5 coverage 6/6 on both salts (main 6/6, replication 5/6)"
+ ],
+ "partial": [],
+ "blocked": [
+  "external benchmarks",
+  "external reviewer",
+  "hosted experiment compute (preflight only)"
+ ],
+ "not_tested": [
+  "RSI generation",
+  "retention suite",
+  "learning-procedure transfer",
+  "target-only concepts beyond 0/20"
+ ],
+ "limits": [
+  "designed non-identity microcosm",
+  "calibration used for coverage repair",
+  "hosted stage is a read-only preflight, not hosted compute",
+  "no graph/rule domain",
+  "same team",
+  "no external reviewer",
+  "engine source withheld",
+  "run.py edited after freeze (D1)",
+  "earlier attempts without saved output (D2)"
+ ]
+}

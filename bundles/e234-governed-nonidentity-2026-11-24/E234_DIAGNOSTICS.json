@@ -1,0 +1,152 @@
+{
+ "schema": "cain42.e234.diagnostics.v1",
+ "generated_at": "2026-11-24T21:32:36Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "source_library": {
+  "main": {
+   "source_macros": 8,
+   "macros": [
+    [
+     0,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "overlap_shared": {
+    "exact": 3,
+    "contains": 3,
+    "macros": 8
+   },
+   "shared_chunks": [
+    [
+     6,
+     11
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  },
+  "replication": {
+   "source_macros": 10,
+   "macros": [
+    [
+     4,
+     4
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "overlap_shared": {
+    "exact": 5,
+    "contains": 5,
+    "macros": 10
+   },
+   "shared_chunks": [
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "interpretation": "post-hoc only: source macro coverage of shared chunks differs between salts; the frozen verdict is not changed"
+}

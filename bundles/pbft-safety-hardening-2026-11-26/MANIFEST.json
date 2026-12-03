@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.pbft-safety-hardening.v1",
+ "generated_at": "2026-11-26T11:42:42Z",
+ "files": {
+  "REPORT.md": "7d916f18d206443067585bee58415ad70676995eb1d1ee8b943782ca2a4d7220",
+  "SUMMARY.json": "45603b4dddddb9689942f15f0e8a9df0375d5f4dcf3d3cafab8e77b8c0f57d91",
+  "fuzz/pbft_fuzz_n1.json": "1a42c1dafab53ef9eb64da1222cbf9ac23e153e2db1786575bd1bd195627de76",
+  "fuzz/pbft_fuzz_n2.json": "9eb62e6b59ee29d628555e3a16ca9b711a931286b5b5cb46694ebf9660cc4e07",
+  "fuzz/pbft_fuzz_n3.json": "7620ade8e43b526a57d3e7e9efc9417cac9156536d49068ef941495b22608675",
+  "fuzz/pbft_fuzz_n4.json": "6a10898feb4377c02969e65ae9d7b86b4427dd9d4bcfd0be857a492602c20a93",
+  "verify_pbft_hardening_offline.py": "cc46a6d344525810ed464de7ef09755d3d7d0612140e733212931035472d95dd"
+ },
+ "merkle_root": "864bf4747771d80b10d14fb2084b2515f87d925f01e4a99fe925f5f13f0c5541",
+ "pubkey_ed25519": "9cc1180f3154b585770465fc63a8bbfd93d8c50364e405b9b8b1cb5cd3c4de6c",
+ "key_note": "self-generated (integrity, not identity)",
+ "signature": "fbffdf92f81d9d27ca7d64dc7b9092ce51e2b60d1fd81fab8c336f9314766f7302ab769212df8bfc0242d8d4a262e8a783ad2832b515944c47884488921c800c"
+}

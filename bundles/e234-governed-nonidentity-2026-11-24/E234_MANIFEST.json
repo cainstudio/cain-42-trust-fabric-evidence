@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.e234.manifest.v1",
+ "evolution": "E234",
+ "label": "NOT_SUPPORTED",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-24T21:34:33Z",
+ "files": {
+  "E234_COMPLETION.json": "6a84de62770f8ed8c35ff1502458e2fb58e509fb3b6fb18437364c073a0f5fe7",
+  "E234_DIAGNOSTICS.json": "0c46b13ea945de0d461f0d7e33a0d1b2e6abb6475e4fb9e847741aa83eafaeaf",
+  "E234_FINAL_REPORT.md": "d91104cf66a1db33ccfbc9461a12b8a2ac142e9ad823a23f5612690d1ae19a66",
+  "E234_GOVERNANCE.json": "aa0442ef20b64c7d673f127e36a31581c50e0c4c64b92503dd7e214f5788e61e",
+  "E234_LIMITATIONS.md": "61702cc448432e1869d21d0f0218342ae3e57d5de34ff342713b3149f82f7c05",
+  "E234_NEXT_RESEARCH_PLAN.md": "9b95f6f4f65417ff8728fa806f1eb9f8a0bcaa2cae6f3044a58e94ec87c5d81e",
+  "E234_PREREGISTRATION.json": "ab6ff1e8f752096c47f8c1e273d9e854e14f3fe8c3afec4a441471b6832db5ef",
+  "E234_PREREGISTRATION_FREEZE.json": "79140fd6550b0da13846fe9c3227adc040b8ee7ba13e414dbe9c569747d0b341",
+  "E234_PUBLIC_SUMMARY.md": "6b29b70c4db9e80c2985ae50bb0168b8c11a0ac8a2d5c241a255220bf782f7cd",
+  "E234_RUN_REPORT.json": "07f2f6d8d7af96bf78ffc1c610461d0efdde0695b34af90e3996c259c68f77ad",
+  "E234_SALTS_REVEALED.json": "9d987c0820a3054ac5dc4b39aa0893f9597f1951ee66d5a2d00dd4a9d49dd11a",
+  "E234_TASKS.json": "7c24e2de6ac5dfaa7878b3d51e1e7d724eef6fc5c7f25de0d188429795a0d466",
+  "verify_e234_offline.py": "7114eed1a8f6d2b2f414871450d0bfe1b9627fe899aa3e96ae7fcb8bbd8f7ff2"
+ },
+ "merkle_root": "88edd9919c58af726dabb047768ae9a8d02be9f0fa1aba61d1aa4be189d9bfc9",
+ "pubkey_ed25519": "ee3c5a6e9d45df39fa572a8b0c23c7b20e2f0dddfd7395e85d496ab35fe548b3",
+ "pubkey_fingerprint": "ee3c5a6e9d45df39",
+ "key_note": "self-generated for E234 (integrity, not third-party identity)",
+ "headline": {
+  "verdict": "NOT_SUPPORTED",
+  "governed_runner": "9/9",
+  "mechanism": "M3 rejected; no unsafe promotion",
+  "main": {
+   "aligned": 4,
+   "identity": 5,
+   "random_mapping": 7,
+   "scratch": 0,
+   "compute": 3
+  },
+  "replication": {
+   "aligned": 10,
+   "identity": 3,
+   "random_mapping": 5,
+   "scratch": 0,
+   "compute": 6
+  }
+ },
+ "signature": "0d4e32f5e3aa3460c41ea26eef769b660d6a85000794dde3d5c1f46775c7a375643697e100006ce604240bd452d46185f11b64be87f1a02b86ac2cac3785d506"
+}

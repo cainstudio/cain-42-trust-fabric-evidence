@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.e235.deviations.v1",
+ "evolution": "E235",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "written_at": "2026-11-24T23:58:00Z",
+ "deviations": [
+  {
+   "id": "D1",
+   "what": "run.py was edited after the preregistration freeze",
+   "before": "d27f48a6f18cf41ffc9bcc75a67106f96c5c1aac85eadeb1c3ec6e955e35296e",
+   "after": "3b9675df3c40dc1dffa9027e0be607591fa66976e2c77f8dfc157d375fdaa211",
+   "when": "file mtime 2026-11-24T21:50Z; frozen 21:42:21Z",
+   "unchanged_at_freeze_hash": {
+    "e235/engine.py": "92ca6b37ca6d3c2ea28750afb7835766fa45976a4949ba1d1c5b72b28ee3ff36",
+    "e235/hosted.py": "5d19ddde88bfa3ed41a54a45914d790047a92893d2f1ce5779cf85d0ef0fc0e6",
+    "e234/runner.py": "98ac9e086402e28a0c8f33dfc4d733a5788f11e16739134db0c6a269961a958b"
+   },
+   "why_it_matters": "run.py builds the verdict and the report. engine.py (the experiment), hosted.py (the probe), the governed runner, the salts and the verdict rule are unchanged, and the engine is deterministic given the salts, so the arm outcomes cannot depend on the edit. The pre-edit run.py is not recoverable (no copy exists; its bytecode was overwritten), so the content of the edit cannot be shown.",
+   "disclosure": "disclosed; the result is reported under the unchanged preregistered verdict rule"
+  },
+  {
+   "id": "D2",
+   "what": "Three earlier execution attempts before the completed run",
+   "before": "one run",
+   "after": "attempt 1 (21:42Z) consumed permits for all three stages, then exited before writing a report; attempt 2 (21:51Z) consumed main + replication permits, no report; attempt 3 (21:59Z, pid 1185158) consumed main + replication permits and was interrupted by the 22:03Z power/battery emergency; attempt 4 (completed run) on 2026-11-24 ~23:5xZ",
+   "evidence": "/root/.cain-e235/permits.db (private): permit scopes and used flags; /tmp/e235.pid; empty /tmp/e235_run.log",
+   "why_it_matters": "The earlier attempts' outputs (stdout) were not saved, so it cannot be shown whether the prior session saw partial arm counts before editing run.py. Because the engine, salts and verdict rule are frozen and deterministic, a repeat cannot change the outcome, only its reporting.",
+   "disclosure": "disclosed; the completed run is a re-execution of the same frozen engine on the same committed salts"
+  },
+  {
+   "id": "D3",
+   "what": "Completion session differs from the design session",
+   "before": "design session (interrupted)",
+   "after": "completion session (Claude Code, 2026-11-24 ~23:50Z) ran, verified, sealed and published",
+   "disclosure": "same team; no external reviewer"
+  }
+ ]
+}

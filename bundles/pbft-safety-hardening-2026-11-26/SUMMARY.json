@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.pbft-safety-hardening.v1",
+ "generated_at": "2026-11-26T11:42:42Z",
+ "entity": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "commit": "253d410d69a7f27fc85dace5a3732494e7c145a0",
+ "image": "cain-cluster-node:mr-253d410",
+ "image_id": "sha256:f50c7f205265ac41f8bb4f463b794dcf4cca45e036cef8f58807ee1b4ecc204f",
+ "holes_closed": [
+  "strictly monotonic PBFTWriteAheadLog.set_left_view (SQL MAX) and removal of unsafe anti_entropy_tick view step-down",
+  "primary refuses PRE_PREPARE / PREPARE / resend / redrive in any view already left (Castro-Liskov 4.4)",
+  "monotonic NEW_VIEW formation and adoption durably advances pbft_left_view and rejects views already left",
+  "primary-resignation liveness rotation to v+1 so healed partitions recover without voting in a left view"
+ ],
+ "tests": {
+  "view_change_regression": "10/10",
+  "view_divergence": "5/5",
+  "leader_equivocation": "3/3",
+  "partition_and_healed_convergence": "3/3",
+  "pbft_reference_model": "5/5",
+  "pbft_full_suite": "251/251"
+ },
+ "fuzz": {
+  "n1": {
+   "seeds": 1,
+   "findings": 0,
+   "safe": true,
+   "post_fuzz": "ALLOW"
+  },
+  "n2": {
+   "seeds": 1,
+   "findings": 0,
+   "safe": true,
+   "post_fuzz": "ALLOW"
+  },
+  "n3": {
+   "seeds": 1,
+   "findings": 0,
+   "safe": true,
+   "post_fuzz": "ALLOW"
+  },
+  "n4": {
+   "seeds": 1,
+   "findings": 0,
+   "safe": true,
+   "post_fuzz": "ALLOW"
+  }
+ },
+ "live_clusters": {
+  "cain-mr-03": {
+   "nodes_upgraded": 4,
+   "verdict": "SAFE",
+   "view": 3033,
+   "stable_checkpoint": 800810,
+   "application_state_hash": "0b6b63e8d0ca34824a787e921823b8e4c0589899000f702500d6c0864476c027",
+   "quarantined": [],
+   "findings": [],
+   "witness_preserved": "cain-mr3-node-1 view-781 COMMIT_CERT preserved",
+   "live_guard_triggers_node1": {
+    "prepare_refused_after_view_change": 4,
+    "commit_refused_after_view_change": 1,
+    "propose_refused_after_view_change": 1
+   }
+  },
+  "cain-mr-01": {
+   "nodes_upgraded": 4,
+   "previous_image": "cain-cluster-node:mr-b2005ba",
+   "verdict": "SAFE",
+   "view": 1535,
+   "commit_index": 143754,
+   "max_commit_spread": 0,
+   "application_state_hash": "2b32eb596f33052a8346d3409e404126b3e020e339d28ba8ff30d0abe671677f",
+   "quarantined": [],
+   "findings": []
+  }
+ },
+ "honest_limits": [
+  "cain-mr-03 stays quarantined for customer anchoring until a new 48h soak completes and verifies offline",
+  "historical seq 386,367 safety violation on cain-mr-03 is preserved, not undone",
+  "validators are operated by FIRME AI CORPORATION in one administrative domain; independent witness cosignatures = 0 until human-submitted Witness Network onboarding completes",
+  "no third-party audit or certification"
+ ]
+}
