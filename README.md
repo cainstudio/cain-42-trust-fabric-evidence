@@ -9,16 +9,26 @@ This repo has **259 OMEGA-sealed bundles** covering the fabric the organism runs
 **Full list:** [INDEX.md](INDEX.md) · [INDEX.json](INDEX.json)
 
 
-## Audit it in under 60 seconds
+## Audit it yourself
 
 ```bash
 git clone --depth 1 https://github.com/cainstudio/cain-42-trust-fabric-evidence && cd cain-42-trust-fabric-evidence
-pip install cryptography
-python3 verify_all.py            # 60 s: hash every file, check every Merkle root against its OMEGA seal,
-                                 # re-run every fast verifier, then a random sample of slow ones
-CAIN_AUDIT_SEED=my-seed python3 verify_all.py   # you choose the random sample
-python3 verify_all.py --full     # re-run every bundle verifier (slow ones take minutes; see VERIFY_TIMING.json)
-python3 verify_all.py ksr28      # one bundle, full
+python3 -m venv v && v/bin/pip install -r requirements-audit.txt
+v/bin/python verify_all.py --full        # run every bundle's verifier (can take several minutes)
+v/bin/python verify_all.py               # quick: integrity checks; a skipped verifier shows as PARTIAL, not PASS
 ```
 
-`verify_all.py` is ~200 lines of standard-library Python that you can read before running. It never modifies the repo: every verifier runs in a temporary copy. Our own run is in `REFERENCE_RESULTS.json`, so you can compare yours with ours. Failures are printed with their published explanation, not hidden. The last line reads `UNEXPLAINED FAILURES: 0`, or names each unexpected failure.
+For each bundle, `verify_all.py` checks the OMEGA seal's Ed25519 signature, recomputes the Merkle root inside that seal, hashes every file, compares all names and bytes with a signed content ledger, and runs the bundle's own verifier on a clean copy. Exit code 0 means every bundle passed; 1 means a check failed; 2 means something was not checked.
+
+**Our own full run: 256 of 259 PASS, 3 FAIL, 0 PARTIAL, 0 UNSUPPORTED, 0 BLOCKED** (`REFERENCE_RESULTS.json`).
+
+| Not a PASS | State | Why |
+|---|---|---|
+| `clr-continual-governed-memory-2026-11-29` | FAIL | its verifier recomputes from the vendor's private traffic database, so nobody outside can run it |
+| `gtx-governed-transfer-2026-11-29` | FAIL | GTX_VERIFICATION_RESULTS.json was regenerated after sealing |
+| `real-precision-repair-2026-11-29` | FAIL | its verifier re-reads private key files that are never published, so nobody outside can run it fully |
+
+PASS means the published records are intact and internally consistent. It does not re-run the experiments and is not a third-party review: the seals, ledger, verifiers and this script all come from CAIN-42.
+
+**Correction, 2026-12-07:** kit 1 counted skipped verifiers as passes, did not check seal signatures and did not fail on a root mismatch. Kit 2.0.0 fixes this. The earlier results are superseded.
+
